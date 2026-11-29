@@ -21,7 +21,7 @@ Los documentos almacenados aquí funcionan como respaldo de ejercicios, práctic
 
 ![En palabras simples · Guía para estudiantes](../assets/readme-banners/en-palabras-simples.svg)
 
-Este archivo es un catálogo de materiales originales. Usa los enlaces del [portafolio académico](../README.md#elige-tu-ruta) para encontrar primero las actividades explicadas y recurre a este catálogo cuando necesites consultar la evidencia de origen.
+Esta página es el catálogo de los materiales de origen publicados o inventariados. Usa los enlaces del [portafolio académico](../README.md#elige-tu-ruta) para encontrar primero las actividades explicadas y recurre a este catálogo cuando necesites consultar la evidencia de origen.
 
 ## Objetivo de esta carpeta
 
@@ -51,17 +51,17 @@ archivos-originales/
 
 Los archivos originales se relacionan con las áreas documentadas del repositorio de la siguiente manera:
 
-| Carpeta de archivos originales | Carpeta documentada | Área de aprendizaje |
+| Materia | Dónde consultar el origen | Qué encontrarás |
 |---|---|---|
-| `introduccion-programacion` | `00-introduccion-a-la-algoritmia` | Introducción a la Algoritmia (material fuente archivado bajo su nombre de origen) |
-| `fundamentos-programacion` | `01-fundamentos-programacion` | Fundamentos de Programación en C# |
-| `programacion-orientada-a-objetos` | `03-programacion-orientada-a-objetos` | Programación Orientada a Objetos |
-| `diseno-y-analisis-de-algoritmos` | `05-diseno-y-analisis-de-algoritmos` | Diseño y Análisis de Algoritmos |
-| `programacion-funcional-sml` | `15-programacion-funcional-sml` | Programación Funcional-SML |
-| `bases-de-datos` | `06-bases-de-datos` | Bases de Datos |
-| [algoritmo-clasico-y-estructura-de-datos](algoritmo-clasico-y-estructura-de-datos/README.md) | [04-algoritmo-clasico-y-estructura-de-datos](../04-algoritmo-clasico-y-estructura-de-datos) | Algoritmos Clásicos y Estructuras de Datos |
-| [fundamentos-sistemas-computacionales](fundamentos-sistemas-computacionales) | [02-fundamentos-sistemas-computacionales](../02-fundamentos-sistemas-computacionales) | Fundamentos de Sistemas Computacionales |
-| [Catálogo de Fundamentos de Redes](../07-fundamentos-de-redes/archivo/README.md) | [07 · Fundamentos de Redes](../07-fundamentos-de-redes/README.md) | Entregas, exposiciones y simuladores en sus carpetas de la materia; sin duplicar el archivo aquí. |
+| [00 · Introducción a la Algoritmia](../00-introduccion-a-la-algoritmia/README.md) | [Abrir catálogo](introduccion-programacion/README.md) | Entregas, diagramas y archivos de trabajo identificados en el [inventario](introduccion-programacion/INVENTARIO.md). |
+| [01 · Fundamentos de Programación](../01-fundamentos-programacion/README.md) | [Abrir catálogo](fundamentos-programacion/README.md) | Textos de práctica conservados; las cinco fichas publicadas se leen en la materia. |
+| [02 · Fundamentos de Sistemas Computacionales](../02-fundamentos-sistemas-computacionales/README.md) | [Abrir catálogo](fundamentos-sistemas-computacionales/README.md) | Documentos y fuentes enlazados en el [inventario](fundamentos-sistemas-computacionales/INVENTARIO.md). |
+| [03 · Programación Orientada a Objetos](../03-programacion-orientada-a-objetos/README.md) | [Abrir catálogo](programacion-orientada-a-objetos/README.md) | Textos de práctica de la carpeta histórica; no equivalen a las cinco soluciones C#. |
+| [04 · Algoritmos Clásicos y Estructuras de Datos](../04-algoritmo-clasico-y-estructura-de-datos/README.md) | [Abrir catálogo](algoritmo-clasico-y-estructura-de-datos/README.md) | [Inventario](algoritmo-clasico-y-estructura-de-datos/INVENTARIO.md); las entregas seleccionadas se enlazan desde la materia. |
+| [05 · Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos/README.md) | [Abrir catálogo](diseno-y-analisis-de-algoritmos/README.md) | Textos de práctica y estudio archivados; las seis fichas publicadas se leen en la materia. |
+| [06 · Bases de Datos](../06-bases-de-datos/README.md) | [Abrir catálogo](bases-de-datos/README.md) | Modelos, consultas y documentos con [inventario](bases-de-datos/INVENTARIO.md). |
+| [07 · Fundamentos de Redes](../07-fundamentos-de-redes/README.md) | [Abrir catálogo](../07-fundamentos-de-redes/archivo/README.md) | El catálogo de la materia enlaza entregas y simuladores sin duplicarlos en esta carpeta. |
+| [15 · Programación Funcional (SML)](../15-programacion-funcional-sml/README.md) | [Abrir catálogo](programacion-funcional-sml/README.md) | Capturas y PDF; los desarrollos didácticos se mantienen en la materia. |
 
 ---
 
@@ -165,7 +165,7 @@ Las soluciones finales deben mantenerse en las carpetas principales del reposito
 
 ## Introducción a la Algoritmia
 
-Los [documentos de apoyo](introduccion-programacion/README.md) reúnen lectura, entregas grupales, diagramas, código y retroalimentación. La [materia 01](../00-introduccion-a-la-algoritmia) presenta las siete actividades y las diferencias entre versiones. El [inventario](introduccion-programacion/INVENTARIO.md) registra los documentos publicados y el material conservado sin republicar.
+Los [documentos de apoyo](introduccion-programacion/README.md) reúnen lectura, entregas grupales, diagramas, código y retroalimentación. La [materia 00](../00-introduccion-a-la-algoritmia) presenta las siete actividades y las diferencias entre versiones. El [inventario](introduccion-programacion/INVENTARIO.md) registra los documentos publicados y el material conservado sin republicar.
 
 ## Algoritmos Clásicos y Estructuras de Datos
 

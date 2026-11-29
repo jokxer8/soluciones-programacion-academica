@@ -12,6 +12,8 @@ Los documentos almacenados aquí funcionan como respaldo académico de ejercicio
 
 ---
 
+[Inicio del portafolio](../../README.md) · [Catálogo de archivos](../README.md) · [Materia documentada](../../01-fundamentos-programacion/README.md)
+
 ## En palabras simples
 
 ![En palabras simples · Guía para estudiantes](../../assets/readme-banners/en-palabras-simples.svg)
@@ -30,17 +32,16 @@ Estos archivos permiten conservar la trazabilidad entre el material académico i
 
 ---
 
-## Contenido esperado
+## Archivos publicados
 
-Esta carpeta puede incluir archivos originales en diferentes formatos, tales como:
+Esta carpeta contiene 23 archivos TXT de ejercicios y conjuntos de práctica. El listado de archivos de GitHub muestra el conjunto completo; estos accesos son una selección para orientarte.
 
-- TXT
-- PDF
-- DOCX
-- Imágenes
-- Archivos de código
-- Enunciados de prácticas
-- Parciales o tareas académicas
+- [Ejercicio Can Say Hello](1.%20can-say-hello.txt)
+- [Saltos en un arreglo](2.%20saltos-en-un-arreglo.txt)
+- [Subsecuencia creciente](3.%20subsecuencia-creciente.txt)
+- [Ejercicio 20](23.%20ejercicio-20.txt)
+
+Si buscas una actividad explicada y su alcance, vuelve a la [materia 01](../../01-fundamentos-programacion/README.md). Los archivos de esta carpeta se consultan como material de origen; no todos tienen una ficha o una solución verificada.
 
 ---
 

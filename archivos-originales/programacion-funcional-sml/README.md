@@ -12,6 +12,8 @@ Los documentos almacenados aquí funcionan como respaldo académico de foros, ac
 
 ---
 
+[Inicio del portafolio](../../README.md) · [Catálogo de archivos](../README.md) · [Materia documentada](../../15-programacion-funcional-sml/README.md)
+
 ## En palabras simples
 
 ![En palabras simples · Guía para estudiantes](../../assets/readme-banners/en-palabras-simples.svg)
@@ -34,20 +36,15 @@ Estos documentos no representan necesariamente las versiones finales documentada
 
 ---
 
-## Contenido de la carpeta
+## Archivos publicados
 
-Esta carpeta puede incluir archivos originales en diferentes formatos, tales como:
+Esta carpeta contiene 52 archivos de trabajo: 44 capturas PNG, una JPG y siete documentos PDF. El listado de archivos de GitHub muestra el conjunto completo; los enlaces siguientes llevan a fichas de aprendizaje que explican el material en su contexto.
 
-- PDF
-- PNG
-- JPG
-- TXT
-- DOCX
-- Archivos SML
-- Capturas de respuestas
-- Actividades académicas
-- Participaciones en foros
-- Enunciados o evidencias de trabajo
+- [Primera lectura guiada: cálculo lambda](../../15-programacion-funcional-sml/calculo-lambda-fundamentos/README.md)
+- [Ejercicios de map e inferencia de tipos](../../15-programacion-funcional-sml/map-inferencia-tipos-sml/README.md)
+- [Guía de listas perezosas](../../15-programacion-funcional-sml/listas-perezosas-sml/README.md)
+
+Si buscas una actividad explicada y su alcance, vuelve a la [materia 15](../../15-programacion-funcional-sml/README.md). Los archivos de esta carpeta se consultan como material de origen; no todos tienen una ficha o una solución verificada.
 
 ---
 

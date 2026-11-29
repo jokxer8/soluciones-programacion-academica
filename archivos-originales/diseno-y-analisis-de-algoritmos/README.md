@@ -12,6 +12,8 @@ Los documentos almacenados aquí funcionan como respaldo académico de ejercicio
 
 ---
 
+[Inicio del portafolio](../../README.md) · [Catálogo de archivos](../README.md) · [Materia documentada](../../05-diseno-y-analisis-de-algoritmos/README.md)
+
 ## En palabras simples
 
 ![En palabras simples · Guía para estudiantes](../../assets/readme-banners/en-palabras-simples.svg)
@@ -30,17 +32,17 @@ Estos archivos permiten conservar la trazabilidad entre el material académico i
 
 ---
 
-## Contenido esperado
+## Archivos publicados
 
-Esta carpeta puede incluir archivos originales en diferentes formatos, tales como:
+Esta carpeta contiene 49 archivos TXT de ejercicios, apuntes y evaluaciones. El listado de archivos de GitHub muestra el conjunto completo; estos accesos son una selección para orientarte.
 
-- TXT
-- PDF
-- DOCX
-- Imágenes
-- Archivos de código
-- Enunciados de prácticas
-- Parciales o tareas académicas
+- [Factorial](9.%20factorial.txt)
+- [Fibonacci](10.%20fibonacci.txt)
+- [Cambio de moneda](32.%20cambio-de-moneda.txt)
+- [Árbol de expansión mínima](31.%20arbol-de-expansion-minima.txt)
+- [Apuntes para el final](43.%20estudios-para-el-final.txt)
+
+Si buscas una actividad explicada y su alcance, vuelve a la [materia 05](../../05-diseno-y-analisis-de-algoritmos/README.md). Los archivos de esta carpeta se consultan como material de origen; no todos tienen una ficha o una solución verificada.
 
 ---
 

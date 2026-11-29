@@ -12,6 +12,8 @@ Los documentos almacenados aquí funcionan como respaldo académico de ejercicio
 
 ---
 
+[Inicio del portafolio](../../README.md) · [Catálogo de archivos](../README.md) · [Materia documentada](../../03-programacion-orientada-a-objetos/README.md)
+
 ## En palabras simples
 
 ![En palabras simples · Guía para estudiantes](../../assets/readme-banners/en-palabras-simples.svg)
@@ -30,18 +32,17 @@ Estos archivos permiten conservar la trazabilidad entre el material académico i
 
 ---
 
-## Contenido esperado
+## Archivos publicados
 
-Esta carpeta puede incluir archivos originales en diferentes formatos, tales como:
+Esta carpeta contiene 11 archivos TXT de ejercicios, foros y conjuntos de práctica. El listado de archivos de GitHub muestra el conjunto completo; estos accesos son una selección para orientarte.
 
-- TXT
-- PDF
-- DOCX
-- Imágenes
-- Archivos de código
-- Enunciados de prácticas
-- Tareas académicas
-- Parciales o ejercicios evaluativos
+- [Pila](0.%20pila.txt)
+- [Cola](1.%20cola.txt)
+- [Factorial](2.%20factorial.txt)
+- [Primer foro](4.%20foro-1.txt)
+- [Último conjunto de ejercicios](10.%20set-de-ejercicios-7.txt)
+
+Si buscas una actividad explicada y su alcance, vuelve a la [materia 03](../../03-programacion-orientada-a-objetos/README.md). Los archivos de esta carpeta se consultan como material de origen; no todos tienen una ficha o una solución verificada.
 
 ---
 
