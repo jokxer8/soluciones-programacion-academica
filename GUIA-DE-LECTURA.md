@@ -60,4 +60,13 @@ En [07 · Fundamentos de Redes](07-fundamentos-de-redes/README.md), empieza por 
 
 Un ejemplo permite seguir una solución con datos concretos. Una prueba ejecutada tiene un resultado registrado y debe consultarse con sus condiciones y herramientas. Un conjunto de pruebas correcto respalda los casos incluidos; no implica haber probado cualquier entrada posible.
 
+### Cómo comprobar el alcance con un ejemplo real
+
+| Si encuentras… | ¿Por qué? | ¿Para qué? | ¿Cómo? | ¿Cuándo usarlo? |
+|---|---|---|---|---|
+| Un ejemplo ilustrado | Ayuda a seguir una idea con pocos datos. | Predecir qué debería pasar. | Calcula antes de mirar la salida; por ejemplo, prueba los catetos 3 y 4 en el [triángulo](00-introduccion-a-la-algoritmia/triangulo-rectangulo/README.md). | Antes de ejecutar el código o comparar versiones. |
+| Una prueba ejecutada | El entorno y los casos condicionan su alcance. | Confirmar qué se comprobó. | Contrasta entradas, salidas y entorno en el [informe de C/FASM](02-fundamentos-sistemas-computacionales/PRUEBAS-LINUX.md) o en las [pruebas del hotel](06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md). | Al comprobar una afirmación como «132 comparaciones correctas» o «79 pruebas correctas». |
+| Un resultado en simulación | Un simulador permite observar un modelo y no una red real. | Reconocer qué escenario se documentó. | Abre la [matriz de Cadena Hotelera](07-fundamentos-de-redes/proyecto-cadena-hotelera/validacion.md) y compara cada escenario con su evidencia. | Cuando un informe o archivo `.pkt` describe un laboratorio de redes. |
+| Una entrega o consigna | Su presencia no confirma una solución ni una calificación. | Distinguir trabajo original, material didáctico y evidencia no localizada. | Revisa la [Práctica 3](04-algoritmo-clasico-y-estructura-de-datos/practica-03/README.md): identifica el mandato y el desarrollo complementario por separado. | Antes de atribuir una entrega o interpretar el estado de una materia. |
+
 El estado de organización de una materia indica si sus actividades están documentadas. Las mejoras de software se siguen por separado en [Pendientes](PENDIENTES.md) y, para el hotel, en su [tablero](https://github.com/users/jokxer8/projects/1). Una evidencia de un parcial corresponde a esa evaluación y no sustituye una certificación de nota final.

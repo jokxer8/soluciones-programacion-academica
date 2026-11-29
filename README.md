@@ -16,7 +16,7 @@ Recorre las materias en orden y encuentra el código, las explicaciones y las ev
 
 Soy Kelvin César Del Castillo Torres. Este portafolio reúne soluciones, actividades y proyectos de mi formación en Ingeniería en Ciencias de la Computación en la **PUCMM**, con entregas originales, explicaciones y pruebas diferenciadas.
 
-El portafolio reúne materias cursadas con actividades y fuentes académicas documentadas, además de materias planificadas en estado pendiente. Explico cómo abordé los problemas, conservo las entregas disponibles y distingo las revisiones nuevas de los trabajos originales. Las materias 08 y 10 reúnen programas de estudio, evidencias, actividades, proyectos y competencias; ambas se consideran completadas dentro del alcance documental publicado.
+El portafolio reúne materias cursadas con actividades y fuentes académicas documentadas, además de materias planificadas en estado pendiente. Explico cómo abordé los problemas, conservo las entregas disponibles y distingo las revisiones nuevas de los trabajos originales. El mapa de cobertura indica qué se publicó. La guía de lectura explica cómo distinguir un ejemplo, una entrega y una prueba ejecutada.
 
 ---
 
@@ -57,7 +57,7 @@ El mapa distingue cobertura documental de ejecución de pruebas. Una materia pue
 
 [08 · Sistemas Operativos](08-sistemas-operativos) → [09 · Inteligencia de Negocios](09-inteligencia-de-negocios) → [10 · Introducción a la Ingeniería de Software](10-introduccion-a-la-ingenieria-de-software) → [11 · Arquitectura de Software](11-arquitectura-de-software) → [12 · Programación Web](12-programacion-web) → [13 · Introducción a la Inteligencia Artificial](13-introduccion-a-la-inteligencia-artificial) → [14 · Contabilidad para Ciencias de la Computación](14-contabilidad-para-ciencias-de-la-computacion) → [15 · Programación Funcional-SML](15-programacion-funcional-sml)
 
-Cada actividad conecta **enunciado → desarrollo → código → evidencia**. Las pruebas y sus límites se documentan en la materia correspondiente.
+Abre la ficha de una actividad y sigue el **enunciado → desarrollo → código → evidencia** según el material disponible. Algunas fichas conservan solo la consigna o un desarrollo complementario; sus límites se indican junto a los archivos.
 
 ---
 
@@ -89,11 +89,12 @@ El código y los documentos permiten seguir mi práctica con distintos paradigma
 | [13 - Introducción a la Inteligencia Artificial](13-introduccion-a-la-inteligencia-artificial) | Materia planificada; contenido pendiente. | Pendiente |
 | [14 - Contabilidad para Ciencias de la Computación](14-contabilidad-para-ciencias-de-la-computacion) | Materia planificada; contenido pendiente. | Pendiente |
 | [15 - Programación Funcional-SML](15-programacion-funcional-sml) | Programación funcional, cálculo lambda, tipos, árboles, módulos y listas perezosas. | Completado |
-| [Archivos originales](archivos-originales) | Materiales académicos originales conservados como referencia. | Completado |
 
 ---
 
 ## Estructura general del repositorio
+
+[Abrir el catálogo de materiales de origen](archivos-originales/README.md). Este catálogo es un recurso transversal y no se cuenta entre las 16 materias.
 
 Las carpetas numeradas siguen el orden académico. Las materias sin contenido están marcadas como pendientes; las materias documentadas enlazan a sus índices y evidencias.
 

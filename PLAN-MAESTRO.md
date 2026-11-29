@@ -1,6 +1,6 @@
 # Plan Maestro · Portafolio académico
 
-[Vista visual: Mapa de cobertura académica](README.md#mapa-de-cobertura-académica)
+[Mapa de cobertura académica](README.md#mapa-de-cobertura-académica) · [Catálogo de materiales de origen](archivos-originales/README.md) · [Cómo interpretar los resultados](GUIA-DE-LECTURA.md#ejemplos-pruebas-y-estados)
 
 [Inicio](README.md) · [Guía de lectura](GUIA-DE-LECTURA.md) · [Guía de estilo](GUIA-DE-ESTILO.md) · [Pendientes](PENDIENTES.md)
 
@@ -14,7 +14,6 @@ Corte documental verificado: 27 de noviembre de 2026 UTC. 11 de 16 materias docu
 1. Se organizó el material en una ruta numerada y se preservaron las entregas disponibles y los créditos.
 2. Se incorporaron explicaciones breves y navegación por actividad.
 3. Se registraron pruebas de ejercicios y proyectos en entornos acotados. La ruta externa [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) permite practicar el uso de GitHub desde un repositorio propio.
-
 4. El 27 de noviembre de 2026 se aplicó el estándar de las cuatro preguntas en las 11 materias documentadas y sus guías de apoyo: se actualizaron 127 archivos Markdown en cuatro cambios, sin modificar código, entregas ni evidencias. La [guía de estilo](GUIA-DE-ESTILO.md#en-palabras-simples) define cómo mantenerlo.
 
 ## Tecnologías y resultados comprobados

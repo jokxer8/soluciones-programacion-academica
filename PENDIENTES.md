@@ -10,23 +10,19 @@ El índice contiene las materias 00–15 en el orden académico. Once materias t
 
 Esta lista muestra qué falta publicar o verificar. Si una materia o entrega está pendiente, no significa que el aprendizaje no ocurriera: significa que el repositorio todavía no contiene esa evidencia o comprobación.
 
-## Materias con material en organización
-
-| Posición | Materia | Estado |
-|---:|---|---|
-
-
 ## Materias pendientes de contenido
 
+Estas carpetas son espacios reservados. Se incorporará contenido cuando se disponga del material y esté autorizada su publicación.
+
 | Posición | Materia | Estado |
 |---:|---|---|
-| 09 | [Inteligencia de Negocios](09-inteligencia-de-negocios) | Pendiente de subir |
-| 11 | [Arquitectura de Software](11-arquitectura-de-software) | Pendiente de subir |
-| 12 | [Programación Web](12-programacion-web) | Pendiente de subir |
-| 13 | [Introducción a la Inteligencia Artificial](13-introduccion-a-la-inteligencia-artificial) | Pendiente de subir |
-| 14 | [Contabilidad para Ciencias de la Computación](14-contabilidad-para-ciencias-de-la-computacion) | Pendiente de subir |
+| 09 | [Inteligencia de Negocios](09-inteligencia-de-negocios) | Sin material publicado |
+| 11 | [Arquitectura de Software](11-arquitectura-de-software) | Sin material publicado |
+| 12 | [Programación Web](12-programacion-web) | Sin material publicado |
+| 13 | [Introducción a la Inteligencia Artificial](13-introduccion-a-la-inteligencia-artificial) | Sin material publicado |
+| 14 | [Contabilidad para Ciencias de la Computación](14-contabilidad-para-ciencias-de-la-computacion) | Sin material publicado |
 
-## Materias completadas dentro del alcance publicado
+## Incorporaciones documentadas de las materias 07, 08 y 10
 
 | Posición | Materia | Estado |
 |---:|---|---|
@@ -45,6 +41,8 @@ Estas comprobaciones mejoran la reproducibilidad y la evidencia técnica; **no b
 - **06 · Prácticas SQL:** registrar ejecuciones reproducibles contra cada esquema. [Informe](06-bases-de-datos/VALIDACION.md)
 
 ## Trabajo completado
+
+Para ver el estado de las 16 materias en un solo lugar, consulta el [índice completo](README.md#áreas-principales). Aquí se detallan incorporaciones y comprobaciones con evidencia.
 
 - **07 · Fundamentos de Redes:** quince fichas, [entregas](07-fundamentos-de-redes/tareas/README.md), [siete simuladores](07-fundamentos-de-redes/simuladores/README.md) y cinco escenarios del caso multisede documentados en la [matriz de validación](07-fundamentos-de-redes/proyecto-cadena-hotelera/validacion.md).
 
