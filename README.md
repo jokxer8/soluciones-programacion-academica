@@ -14,7 +14,7 @@ Recorre las materias en orden y encuentra el código, las explicaciones y las ev
 
 </div>
 
-Soy Kelvin César Del Castillo Torres, estudiante de Ingeniería en Ciencias de la Computación en la **Pontificia Universidad Católica Madre y Maestra (PUCMM)**. Aquí reúno soluciones, actividades y proyectos que documentan mi aprendizaje.
+Soy Kelvin César Del Castillo Torres. Este portafolio reúne soluciones, actividades y proyectos de mi formación en Ingeniería en Ciencias de la Computación en la **PUCMM**, con entregas originales, explicaciones y pruebas diferenciadas.
 
 El portafolio reúne materias cursadas con actividades y fuentes académicas documentadas, además de materias planificadas en estado pendiente. Explico cómo abordé los problemas, conservo las entregas disponibles y distingo las revisiones nuevas de los trabajos originales. Las materias 08 y 10 reúnen programas de estudio, evidencias, actividades, proyectos y competencias; ambas se consideran completadas dentro del alcance documental publicado.
 
@@ -27,6 +27,14 @@ El portafolio reúne materias cursadas con actividades y fuentes académicas doc
 Elige una materia y abre una actividad. En **En palabras simples** encontrarás cuatro respuestas por tema o ejercicio: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Después puedes seguir al código, al desarrollo o a la evidencia. Si una carpeta reúne varios ejercicios, léelos uno por uno.
 
 ¿Es tu primera vez en GitHub? La ruta [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) de **En palabras simples** te enseña a crear tu propio repositorio, escribir su README y dar seguimiento a una tarea. Para practicar, usa tu propio repositorio.
+
+## Mapa de cobertura académica
+
+![Once materias documentadas: 00 a 08, 10 y 15. Pendientes: 09 y 11 a 14. No mide calificaciones ni ejecuciones.](./assets/diagramas/cobertura-00-15.svg)
+
+El mapa distingue cobertura documental de ejecución de pruebas. Una materia puede reunir trabajos originales y explicaciones posteriores; la evidencia de cada entrega conserva su alcance.
+
+[Índice y materias](#áreas-principales) · [Evidencias y pruebas](PLAN-MAESTRO.md#tecnologías-y-resultados-comprobados)
 
 ## Elige tu ruta
 

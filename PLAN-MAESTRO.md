@@ -1,5 +1,7 @@
 # Plan Maestro · Portafolio académico
 
+[Vista visual: Mapa de cobertura académica](README.md#mapa-de-cobertura-académica)
+
 [Inicio](README.md) · [Guía de lectura](GUIA-DE-LECTURA.md) · [Guía de estilo](GUIA-DE-ESTILO.md) · [Pendientes](PENDIENTES.md)
 
 ## Propósito y alcance
