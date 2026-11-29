@@ -12,7 +12,7 @@ Se probó el diagrama del triángulo con distintos datos. Compara el resultado e
 
 ## El error de la entrega
 
-Con catetos **3 y 4**, el diagrama original devuelve **hipotenusa 6, área 6 y perímetro 13**. La [captura de la consola](evidencias/raptor-original-3-4.png) registra esa ejecución y su finalización.
+Con catetos **3 y 4**, el diagrama original devuelve **hipotenusa 6, área 6 y perímetro 13**. La [captura de la consola](evidencias/raptor-original-3-4.jpg) registra esa ejecución y su finalización.
 
 El ciclo incrementa `raiz` de uno en uno y sale cuando `raiz*raiz > cateto1*cateto1 + cateto2*cateto2`. Para 3 y 4, no sale en 5: sale en 6. El área se calcula correctamente, pero el error de la hipotenusa también altera el perímetro.
 
@@ -34,7 +34,7 @@ Rechazo catetos numéricos no positivos y resultados fuera del rango representab
 
 ## Casos ejecutados
 
-La [batería RAPTOR](evidencias/pruebas-raptor.rap) asigna los datos de cada caso y utiliza el mismo cálculo y decisiones del diagrama interactivo. Se ejecutó dentro de RAPTOR; no es una simulación del diagrama en otro lenguaje. La [captura completa](evidencias/raptor-corregido-7-casos.png) muestra las siete salidas y `Run Complete`.
+La [batería RAPTOR](evidencias/pruebas-raptor.rap) asigna los datos de cada caso y utiliza el mismo cálculo y decisiones del diagrama interactivo. Se ejecutó dentro de RAPTOR; no es una simulación del diagrama en otro lenguaje. La [captura completa](evidencias/raptor-corregido-7-casos.jpg) muestra las siete salidas y `Run Complete`.
 
 | Caso | Catetos | RAPTOR corregido: hipotenusa; área; perímetro | Comparación con C++ |
 |---|---|---|---|
@@ -48,7 +48,7 @@ La [batería RAPTOR](evidencias/pruebas-raptor.rap) asigna los datos de cada cas
 
 **Resultado: siete casos RAPTOR con el resultado esperado.** La batería general de los cinco programas C++ también se repitió: **32 correctos y 0 fallidos**. Los siete casos RAPTOR no son los mismos siete casos de la batería C++: aquí se añade el caso diminuto y el texto no numérico se mantiene como prueba propia de C++.
 
-Además, abrí el diagrama corregido e introduje manualmente 3 y 4 en sus dos cuadros de entrada. La [captura de esa ejecución](evidencias/raptor-corregido-3-4.png) muestra hipotenusa 5, área 6 y perímetro 12.
+Además, abrí el diagrama corregido e introduje manualmente 3 y 4 en sus dos cuadros de entrada. La [captura de esa ejecución](evidencias/raptor-corregido-3-4.jpg) muestra hipotenusa 5, área 6 y perímetro 12.
 
 En T7 el área cae por debajo del mínimo representable y queda en cero. No es un área geométricamente nula. `E-300` en la consola significa «multiplicado por 10⁻³⁰⁰». No comparo como cadenas salidas con formatos diferentes.
 
@@ -65,3 +65,5 @@ La [página oficial de RAPTOR](https://raptor.martincarlisle.com/) indica que la
 Los casos de RAPTOR cubren entradas numéricas. No se ha validado aquí su comportamiento interactivo ante texto, cancelación ni todas las expresiones que permite su cuadro de entrada. La prueba C++ de texto inválido no se atribuye al diagrama. Estos resultados tampoco prueban todas las combinaciones posibles de números en coma flotante.
 
 [Volver a la actividad](README.md) · [Pendientes](../../PENDIENTES.md)
+
+**Formato de las capturas:** los tres archivos de evidencia son JPEG. La extensión se alineó con el formato real sin recodificar las imágenes ni modificar el contenido de las pruebas.
