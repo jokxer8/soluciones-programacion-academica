@@ -2,14 +2,14 @@
   "records": [
     {
       "source": "2do Examen Kelvin.pdf",
-      "target": "archivos-originales/bases-de-datos/2do-parcial/2do-examen-kelvin.pdf",
+      "target": "06-bases-de-datos/restaurante-consultas-segundo-parcial/evidencia-segundo-parcial.pdf",
       "sha256": "e151eaaf5528a2d7c2b2346655b4787c099560beab0250447a3a2167a32eb74e",
       "reference": "BD-001",
       "publishedSha256": "e151eaaf5528a2d7c2b2346655b4787c099560beab0250447a3a2167a32eb74e"
     },
     {
       "source": "diagrama_restaurante.png",
-      "target": "archivos-originales/bases-de-datos/2do-parcial/diagrama-restaurante.png",
+      "target": "06-bases-de-datos/restaurante-consultas-segundo-parcial/diagrama.png",
       "sha256": "135444752eef36e8ff25c8563d14b8f2d69b6a97bba2bdd8c6f7e99a17cb2355",
       "reference": "BD-002",
       "publishedSha256": "135444752eef36e8ff25c8563d14b8f2d69b6a97bba2bdd8c6f7e99a17cb2355"
@@ -30,14 +30,14 @@
     },
     {
       "source": "Primer Parcial - Base De Datos.pdf",
-      "target": "archivos-originales/bases-de-datos/primer-parcial/primer-parcial-base-de-datos.pdf",
+      "target": "06-bases-de-datos/evaluaciones-evidencia-academica/evidencia-primer-parcial.pdf",
       "sha256": "158710053978d049fffad88ad16219f5d2e5b3871ba725b5ece7ce32229a8c6c",
       "reference": "BD-005",
       "publishedSha256": "158710053978d049fffad88ad16219f5d2e5b3871ba725b5ece7ce32229a8c6c"
     },
     {
       "source": "Primer Parcial - Calificacion.png",
-      "target": "archivos-originales/bases-de-datos/primer-parcial/primer-parcial-calificacion.png",
+      "target": "06-bases-de-datos/evaluaciones-evidencia-academica/calificacion-primer-parcial.png",
       "sha256": "984fa30ba9d8f35acd0d0150270f81c6b9b281a8315b79435681075f946b5bf9",
       "reference": "BD-006",
       "publishedSha256": "984fa30ba9d8f35acd0d0150270f81c6b9b281a8315b79435681075f946b5bf9"
@@ -81,7 +81,7 @@
     },
     {
       "source": "5.3 - Cine.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/5.3-cine.xlsx",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.xlsx",
       "sha256": "cdf51dd2766c28a217f3a52f2f936b54d92f8f63d63641009e81c84f0c9ce9f3",
       "reference": "BD-012",
       "publishedSha256": "cdf51dd2766c28a217f3a52f2f936b54d92f8f63d63641009e81c84f0c9ce9f3"
@@ -126,7 +126,7 @@
     },
     {
       "source": "Diccionario Caso 1 Final.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/diccionario-caso-1-final.xlsx",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diccionario-datos.xlsx",
       "sha256": "5964e5ebae037f30493a03ff76f8b1fab7f3100fca41ae3f70cedf3a111fc9bb",
       "reference": "BD-018",
       "publishedSha256": "5964e5ebae037f30493a03ff76f8b1fab7f3100fca41ae3f70cedf3a111fc9bb"
@@ -157,7 +157,7 @@
     },
     {
       "source": "Diccionario Caso 1 Final.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/diccionario-caso-1-final.xlsx",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diccionario-datos.xlsx",
       "sha256": "5964e5ebae037f30493a03ff76f8b1fab7f3100fca41ae3f70cedf3a111fc9bb",
       "duplicate": true,
       "reference": "BD-022",
@@ -172,21 +172,21 @@
     },
     {
       "source": "ER Aeronave NUEVO-Final.drawio",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/doc-finales/er-aeronave-nuevo-final.drawio",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.drawio",
       "sha256": "da80034bbb72feac5e7c8696b77945c8801608acbbc62e95dd43cad639f12cf9",
       "reference": "BD-024",
       "publishedSha256": "da80034bbb72feac5e7c8696b77945c8801608acbbc62e95dd43cad639f12cf9"
     },
     {
       "source": "ER Aeronave NUEVO-Final.png",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/doc-finales/er-aeronave-nuevo-final.png",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.png",
       "sha256": "0e4863702c0f3494fc0f5ebe931971cacd95638af2fe592d199eeb8e15ae79ef",
       "reference": "BD-025",
       "publishedSha256": "0e4863702c0f3494fc0f5ebe931971cacd95638af2fe592d199eeb8e15ae79ef"
     },
     {
       "source": "Modelo Relacional - Caso 1 Aeronave (3FN) - Con Datos.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/doc-finales/modelo-relacional-caso-1-aeronave-3fn-con-datos.xlsx",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/modelo-relacional-3fn.xlsx",
       "sha256": "8b4dd919bb55920564ed5c94a9eb3850ceea553486a71da8e0279c450769fcc0",
       "reference": "BD-026",
       "publishedSha256": "8b4dd919bb55920564ed5c94a9eb3850ceea553486a71da8e0279c450769fcc0"
@@ -200,7 +200,7 @@
     },
     {
       "source": "ER Aeronave NUEVO-Final.drawio",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/doc-finales/er-aeronave-nuevo-final.drawio",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.drawio",
       "sha256": "da80034bbb72feac5e7c8696b77945c8801608acbbc62e95dd43cad639f12cf9",
       "duplicate": true,
       "reference": "BD-028",
@@ -208,7 +208,7 @@
     },
     {
       "source": "ER Aeronave NUEVO-Final.png",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/doc-finales/er-aeronave-nuevo-final.png",
+      "target": "06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.png",
       "sha256": "0e4863702c0f3494fc0f5ebe931971cacd95638af2fe592d199eeb8e15ae79ef",
       "duplicate": true,
       "reference": "BD-029",
@@ -308,14 +308,14 @@
     },
     {
       "source": "Caso2 - Bolsa Empleo.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-2/caso2-bolsa-empleo.pdf",
+      "target": "06-bases-de-datos/bolsa-empleo-objetos-sql/caso-bolsa-empleo.pdf",
       "sha256": "859e84d391baf205de82dc5d7f855a13e522dae65a6d5057e985498a28871e39",
       "reference": "BD-043",
       "publishedSha256": "859e84d391baf205de82dc5d7f855a13e522dae65a6d5057e985498a28871e39"
     },
     {
       "source": "informe_caso2_bolsa_empleo.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-2/informe-caso2-bolsa-empleo.pdf",
+      "target": "06-bases-de-datos/bolsa-empleo-objetos-sql/informe-solucion.pdf",
       "sha256": "a2c33b3381d2092e3cbf0e80d78fd0c62a361e6ea4f76faf190b99564a180c9b",
       "reference": "BD-044",
       "publishedSha256": "a2c33b3381d2092e3cbf0e80d78fd0c62a361e6ea4f76faf190b99564a180c9b"
@@ -350,28 +350,28 @@
     },
     {
       "source": "5.1_Cine.drawio",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/5.1-cine.drawio",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/diagrama-cine.drawio",
       "sha256": "9efa8a87c229bbda828f947265178b1783b01cf167eb7f668a1fd7d3a88e39a5",
       "reference": "BD-049",
       "publishedSha256": "9efa8a87c229bbda828f947265178b1783b01cf167eb7f668a1fd7d3a88e39a5"
     },
     {
       "source": "5.1_Cine.png",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/5.1-cine.png",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/diagrama-cine.png",
       "sha256": "444c4b9f5840df1964b5bffa34be632c17facce8dd810c9f31fbb0153b55f9d2",
       "reference": "BD-050",
       "publishedSha256": "444c4b9f5840df1964b5bffa34be632c17facce8dd810c9f31fbb0153b55f9d2"
     },
     {
       "source": "5.2 - Hospital.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/5.2-hospital.xlsx",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/transformacion-hospital.xlsx",
       "sha256": "31548b157f370d9f1b81e546c0113de3bc31c53120cc736881602f5edd0445de",
       "reference": "BD-051",
       "publishedSha256": "31548b157f370d9f1b81e546c0113de3bc31c53120cc736881602f5edd0445de"
     },
     {
       "source": "5.3 - Cine.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-1/5.3-cine.xlsx",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.xlsx",
       "sha256": "cdf51dd2766c28a217f3a52f2f936b54d92f8f63d63641009e81c84f0c9ce9f3",
       "duplicate": true,
       "reference": "BD-052",
@@ -386,7 +386,7 @@
     },
     {
       "source": "5.3 Normalizacion.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/5.3-normalizacion.pdf",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.pdf",
       "sha256": "c6017d31da2af666345d822dcf4c9c1b35d003e352ccdc3b5a38dc0eabbe48ab",
       "reference": "BD-054",
       "publishedSha256": "c6017d31da2af666345d822dcf4c9c1b35d003e352ccdc3b5a38dc0eabbe48ab"
@@ -407,21 +407,21 @@
     },
     {
       "source": "Diccionario Cine 5.1.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/diccionario-cine-5.1.xlsx",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/diccionario-cine.xlsx",
       "sha256": "c121649e18a4b0482e60faa28b0beea2fe9f780b30f5b8987b7104bd7af5eacd",
       "reference": "BD-057",
       "publishedSha256": "c121649e18a4b0482e60faa28b0beea2fe9f780b30f5b8987b7104bd7af5eacd"
     },
     {
       "source": "Modelo Relacional - Cine 5.1.xlsx",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/modelo-relacional-cine-5.1.xlsx",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/modelo-relacional.xlsx",
       "sha256": "f9a05db1d877dcfb8cc31ad3e889498dbf3a1e6dbe3c8b7221c06500d0968735",
       "reference": "BD-058",
       "publishedSha256": "f9a05db1d877dcfb8cc31ad3e889498dbf3a1e6dbe3c8b7221c06500d0968735"
     },
     {
       "source": "Modelo Relacional Cine con Diccionario.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-5/modelo-relacional-cine-con-diccionario.pdf",
+      "target": "06-bases-de-datos/cine-modelado-normalizacion/modelo-y-diccionario.pdf",
       "sha256": "95b3bd9c6e08dd283a75ff19ba0b00aa7f959764a9cd6e6ef5859e2d8516c7e0",
       "reference": "BD-059",
       "publishedSha256": "95b3bd9c6e08dd283a75ff19ba0b00aa7f959764a9cd6e6ef5859e2d8516c7e0"
@@ -473,7 +473,7 @@
     },
     {
       "source": "Modelo_Relacionar___Alquiler_Coches.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-unidad-4/modelo-relacionar-alquiler-coches.pdf",
+      "target": "06-bases-de-datos/alquiler-coches-consultas/modelo-relacional.pdf",
       "sha256": "44cb0895cb113ab6bdfcbaa811a9875cd1aab621eaefbdc81a3eb509b9f309f4",
       "reference": "BD-066",
       "publishedSha256": "44cb0895cb113ab6bdfcbaa811a9875cd1aab621eaefbdc81a3eb509b9f309f4"
@@ -551,7 +551,7 @@
     },
     {
       "source": "Cuestionario 2.docx",
-      "target": "archivos-originales/bases-de-datos/tareas/cuestionario-2.docx",
+      "target": "06-bases-de-datos/fundamentos-sistemas-bases-datos/cuestionario-2.docx",
       "sha256": "7c727fe72e0457467bf2a1145695f7cf9af6a8b6116868e5c37e4bc54350e3b5",
       "adapted": true,
       "reference": "BD-077",
@@ -583,7 +583,7 @@
     },
     {
       "source": "Resumen Unidad 1 - BD - Kelvin.docx",
-      "target": "archivos-originales/bases-de-datos/tareas/resumen-unidad-1-bd-kelvin.docx",
+      "target": "06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-1.docx",
       "sha256": "5e736471831bcf696fb367e3a2567ce757225c101f2ab879a85cab2180f9880f",
       "adapted": true,
       "reference": "BD-081",
@@ -591,7 +591,7 @@
     },
     {
       "source": "Resumen Unidad 2 - BD - Kelvin.docx",
-      "target": "archivos-originales/bases-de-datos/tareas/resumen-unidad-2-bd-kelvin.docx",
+      "target": "06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-2.docx",
       "sha256": "9d17768565aa53b763d9ea1980976d6bbb448d05a05176aa43f68428df58da08",
       "adapted": true,
       "reference": "BD-082",
@@ -613,14 +613,14 @@
     },
     {
       "source": "Modelo_Relacional_y_Diccionario_Datos.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/tarea-1-unidad-4/modelo-relacional-y-diccionario-datos.pdf",
+      "target": "06-bases-de-datos/reservas-coches-creacion-datos/modelo-y-diccionario.pdf",
       "sha256": "bded00ae6455037a0b11e0b4f99e4dcaf8ed12f20ebbbcfa76f310c13e5e3c53",
       "reference": "BD-085",
       "publishedSha256": "bded00ae6455037a0b11e0b4f99e4dcaf8ed12f20ebbbcfa76f310c13e5e3c53"
     },
     {
       "source": "Modelo_Relacionar - Alquiler_Coches.pdf",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-unidad-4/modelo-relacionar-alquiler-coches.pdf",
+      "target": "06-bases-de-datos/alquiler-coches-consultas/modelo-relacional.pdf",
       "sha256": "44cb0895cb113ab6bdfcbaa811a9875cd1aab621eaefbdc81a3eb509b9f309f4",
       "duplicate": true,
       "reference": "BD-086",

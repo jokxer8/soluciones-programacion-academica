@@ -25,7 +25,7 @@ Esta página es el catálogo de los materiales de origen publicados o inventaria
 
 ## Objetivo de esta carpeta
 
-Mantener una copia organizada de los documentos originales para conservar la trazabilidad entre el material académico inicial y las versiones finales documentadas en las carpetas principales del repositorio.
+Conservar la trazabilidad entre el material de origen y las fichas de cada materia. Cuando dos archivos tienen el mismo contenido y formato, el catálogo enlaza al que ya está en su ficha. Si la entrega original y la versión didáctica son distintas, se mantienen por separado.
 
 Esta carpeta permite evidenciar que las soluciones documentadas no fueron colocadas de forma aislada, sino que surgieron a partir de materiales académicos previamente desarrollados.
 

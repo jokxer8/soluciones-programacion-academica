@@ -26,7 +26,7 @@ Esta sección reúne los documentos de apoyo de Bases de Datos y del proyecto fi
 
 ## Organización
 
-Los nombres de las copias se normalizan en minúsculas y guiones. El [inventario](INVENTARIO.md) conserva los nombres originales y relaciona todas las rutas, incluidas las copias idénticas. Los [hashes](inventario.json) permiten verificar procedencia y contenido publicado.
+Los nombres de las copias se normalizan en minúsculas y guiones. El [inventario](INVENTARIO.md) conserva los nombres originales y relaciona todas las rutas, incluidas las referencias con el mismo contenido. Si una evidencia ya está publicada en la ficha de su actividad, el inventario enlaza allí; no se guarda otra copia en el archivo. Los nombres de origen y las huellas se conservan. Los [hashes](inventario.json) permiten verificar procedencia y contenido publicado.
 
 ## Enunciados
 

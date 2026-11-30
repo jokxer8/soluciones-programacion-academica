@@ -10,35 +10,35 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 
 | Documento de referencia | Archivo publicado | Tratamiento |
 |---|---|---|
-| 2do Examen Kelvin.pdf | [Ver archivo](2do-parcial/2do-examen-kelvin.pdf) | Copia sin cambios |
-| diagrama_restaurante.png | [Ver archivo](2do-parcial/diagrama-restaurante.png) | Copia sin cambios |
+| 2do Examen Kelvin.pdf | [Ver archivo](../../06-bases-de-datos/restaurante-consultas-segundo-parcial/evidencia-segundo-parcial.pdf) | Copia sin cambios |
+| diagrama_restaurante.png | [Ver archivo](../../06-bases-de-datos/restaurante-consultas-segundo-parcial/diagrama.png) | Copia sin cambios |
 | restaurante_atencion.sql | [Ver archivo](2do-parcial/restaurante-atencion.sql) | Copia sin cambios |
 | SQLQueryKelvinCesar.sql | [Ver archivo](2do-parcial/sqlquerykelvincesar.sql) | Copia sin cambios |
-| Primer Parcial - Base De Datos.pdf | [Ver archivo](primer-parcial/primer-parcial-base-de-datos.pdf) | Copia sin cambios |
-| Primer Parcial - Calificacion.png | [Ver archivo](primer-parcial/primer-parcial-calificacion.png) | Copia sin cambios |
+| Primer Parcial - Base De Datos.pdf | [Ver archivo](../../06-bases-de-datos/evaluaciones-evidencia-academica/evidencia-primer-parcial.pdf) | Copia sin cambios |
+| Primer Parcial - Calificacion.png | [Ver archivo](../../06-bases-de-datos/evaluaciones-evidencia-academica/calificacion-primer-parcial.png) | Copia sin cambios |
 | Primera Prueba Escrita BD.docx | [Ver archivo](enunciados/primera-prueba-escrita-bd.docx) | Copia sin cambios |
 | Proyecto Final.docx | [Ver archivo](enunciados/proyecto-final.docx) | Copia sin cambios |
 | Segunda Prueba Escrita.docx | [Ver archivo](enunciados/segunda-prueba-escrita.docx) | Copia sin cambios |
 | Análisis de caso 1 - La flotilla de aviones.docx | [Ver archivo](tareas/analisis-de-caso-1-la-flotilla-de-aviones.docx) | Adaptación o copia depurada documentada |
 | Análisis de caso 1 - La flotilla de aviones.pdf | [Ver archivo](tareas/analisis-de-caso-1-la-flotilla-de-aviones.pdf) | Adaptación o copia depurada documentada |
-| 5.3 - Cine.xlsx | [Ver archivo](tareas/caso-1/5.3-cine.xlsx) | Copia sin cambios |
+| 5.3 - Cine.xlsx | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.xlsx) | Copia sin cambios |
 | Análisis de caso 1 - La flotilla de aviones (1).pdf | [Ver archivo](tareas/analisis-de-caso-1-la-flotilla-de-aviones.pdf) | Adaptación o copia depurada documentada |
 | Análisis de caso 1 - La flotilla de aviones.pdf | [Ver archivo](tareas/caso-1/analisis-de-caso-1-la-flotilla-de-aviones.pdf) | Adaptación o copia depurada documentada |
 | Análisis de caso 1 - La flotilla de aviones.png | [Ver archivo](tareas/caso-1/analisis-de-caso-1-la-flotilla-de-aviones.png) | Copia sin cambios |
 | Base de Datos - Caso 1.pdf | [Ver archivo](tareas/caso-1/base-de-datos-caso-1.pdf) | Copia sin cambios |
 | Compendio de ejercicios 1.pptx | [Ver archivo](tareas/caso-1/compendio-de-ejercicios-1.pptx) | Copia sin cambios |
-| Diccionario Caso 1 Final.xlsx | [Ver archivo](tareas/caso-1/diccionario-caso-1-final.xlsx) | Copia sin cambios |
+| Diccionario Caso 1 Final.xlsx | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diccionario-datos.xlsx) | Copia sin cambios |
 | Diccionario Caso 1.docx | [Ver archivo](tareas/caso-1/diccionario-caso-1.docx) | Copia sin cambios |
 | Análisis de caso 1 - La flotilla de aviones.pdf | [Ver archivo](tareas/caso-1/analisis-de-caso-1-la-flotilla-de-aviones.pdf) | Adaptación o copia depurada documentada |
 | Compendio de ejercicios 1.pptx | [Ver archivo](tareas/caso-1/compendio-de-ejercicios-1.pptx) | Duplicado referenciado |
-| Diccionario Caso 1 Final.xlsx | [Ver archivo](tareas/caso-1/diccionario-caso-1-final.xlsx) | Duplicado referenciado |
+| Diccionario Caso 1 Final.xlsx | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diccionario-datos.xlsx) | Duplicado referenciado |
 | Diccionario Caso 1.xlsx | [Ver archivo](tareas/caso-1/doc-finales/diccionario-caso-1.xlsx) | Copia sin cambios |
-| ER Aeronave NUEVO-Final.drawio | [Ver archivo](tareas/caso-1/doc-finales/er-aeronave-nuevo-final.drawio) | Copia sin cambios |
-| ER Aeronave NUEVO-Final.png | [Ver archivo](tareas/caso-1/doc-finales/er-aeronave-nuevo-final.png) | Copia sin cambios |
-| Modelo Relacional - Caso 1 Aeronave (3FN) - Con Datos.xlsx | [Ver archivo](tareas/caso-1/doc-finales/modelo-relacional-caso-1-aeronave-3fn-con-datos.xlsx) | Copia sin cambios |
+| ER Aeronave NUEVO-Final.drawio | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.drawio) | Copia sin cambios |
+| ER Aeronave NUEVO-Final.png | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.png) | Copia sin cambios |
+| Modelo Relacional - Caso 1 Aeronave (3FN) - Con Datos.xlsx | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/modelo-relacional-3fn.xlsx) | Copia sin cambios |
 | Modelo Relacional - Caso 1 Aeronave (3FN).xlsx | [Ver archivo](tareas/caso-1/doc-finales/modelo-relacional-caso-1-aeronave-3fn.xlsx) | Copia sin cambios |
-| ER Aeronave NUEVO-Final.drawio | [Ver archivo](tareas/caso-1/doc-finales/er-aeronave-nuevo-final.drawio) | Duplicado referenciado |
-| ER Aeronave NUEVO-Final.png | [Ver archivo](tareas/caso-1/doc-finales/er-aeronave-nuevo-final.png) | Duplicado referenciado |
+| ER Aeronave NUEVO-Final.drawio | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.drawio) | Duplicado referenciado |
+| ER Aeronave NUEVO-Final.png | [Ver archivo](../../06-bases-de-datos/flotilla-aeronaves-modelo-relacional/diagrama.png) | Duplicado referenciado |
 | ER Aeronave NUEVO.drawio | [Ver archivo](tareas/caso-1/er-aeronave-nuevo.drawio) | Copia sin cambios |
 | ER Aeronave.drawio | [Ver archivo](tareas/caso-1/er-aeronave.drawio) | Copia sin cambios |
 | ER Aeronave.png | [Ver archivo](tareas/caso-1/er-aeronave.png) | Copia sin cambios |
@@ -52,30 +52,30 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 | Tablas Prueba DER - Caso 1.xlsx | [Ver archivo](tareas/caso-1/tablas-prueba-der-caso-1.xlsx) | Copia sin cambios |
 | Transformacion_5_2.pdf | [Ver archivo](tareas/caso-1/transformacion-5-2.pdf) | Copia sin cambios |
 | Caso 2.docx | [Ver archivo](tareas/caso-2/caso-2.docx) | Copia sin cambios |
-| Caso2 - Bolsa Empleo.pdf | [Ver archivo](tareas/caso-2/caso2-bolsa-empleo.pdf) | Copia sin cambios |
-| informe_caso2_bolsa_empleo.pdf | [Ver archivo](tareas/caso-2/informe-caso2-bolsa-empleo.pdf) | Copia sin cambios |
+| Caso2 - Bolsa Empleo.pdf | [Ver archivo](../../06-bases-de-datos/bolsa-empleo-objetos-sql/caso-bolsa-empleo.pdf) | Copia sin cambios |
+| informe_caso2_bolsa_empleo.pdf | [Ver archivo](../../06-bases-de-datos/bolsa-empleo-objetos-sql/informe-solucion.pdf) | Copia sin cambios |
 | solucion_caso2_bolsa_empleo.sql | [Ver archivo](tareas/caso-2/solucion-caso2-bolsa-empleo.sql) | Copia sin cambios |
 | 5.1 - Cine.pdf | [Ver archivo](tareas/compendio-5/5.1-cine.pdf) | Copia sin cambios |
 | 5.1 - Cine.xmind | [Ver archivo](tareas/compendio-5/5.1-cine.xmind) | Copia sin cambios |
 | 5.1 Cine DER.xmind | [Ver archivo](tareas/compendio-5/5.1-cine-der.xmind) | Copia sin cambios |
-| 5.1_Cine.drawio | [Ver archivo](tareas/compendio-5/5.1-cine.drawio) | Copia sin cambios |
-| 5.1_Cine.png | [Ver archivo](tareas/compendio-5/5.1-cine.png) | Copia sin cambios |
-| 5.2 - Hospital.xlsx | [Ver archivo](tareas/compendio-5/5.2-hospital.xlsx) | Copia sin cambios |
-| 5.3 - Cine.xlsx | [Ver archivo](tareas/caso-1/5.3-cine.xlsx) | Duplicado referenciado |
+| 5.1_Cine.drawio | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/diagrama-cine.drawio) | Copia sin cambios |
+| 5.1_Cine.png | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/diagrama-cine.png) | Copia sin cambios |
+| 5.2 - Hospital.xlsx | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/transformacion-hospital.xlsx) | Copia sin cambios |
+| 5.3 - Cine.xlsx | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.xlsx) | Duplicado referenciado |
 | 5.3 Normalizacion.docx | [Ver archivo](tareas/compendio-5/5.3-normalizacion.docx) | Copia sin cambios |
-| 5.3 Normalizacion.pdf | [Ver archivo](tareas/compendio-5/5.3-normalizacion.pdf) | Copia sin cambios |
+| 5.3 Normalizacion.pdf | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/normalizacion-ventas.pdf) | Copia sin cambios |
 | Cine DER.pdf | [Ver archivo](tareas/compendio-5/cine-der.pdf) | Copia sin cambios |
 | Diccionario Caso 1.pdf | [Ver archivo](tareas/compendio-5/diccionario-caso-1.pdf) | Copia sin cambios |
-| Diccionario Cine 5.1.xlsx | [Ver archivo](tareas/compendio-5/diccionario-cine-5.1.xlsx) | Copia sin cambios |
-| Modelo Relacional - Cine 5.1.xlsx | [Ver archivo](tareas/compendio-5/modelo-relacional-cine-5.1.xlsx) | Copia sin cambios |
-| Modelo Relacional Cine con Diccionario.pdf | [Ver archivo](tareas/compendio-5/modelo-relacional-cine-con-diccionario.pdf) | Copia sin cambios |
+| Diccionario Cine 5.1.xlsx | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/diccionario-cine.xlsx) | Copia sin cambios |
+| Modelo Relacional - Cine 5.1.xlsx | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/modelo-relacional.xlsx) | Copia sin cambios |
+| Modelo Relacional Cine con Diccionario.pdf | [Ver archivo](../../06-bases-de-datos/cine-modelado-normalizacion/modelo-y-diccionario.pdf) | Copia sin cambios |
 | Modelo Relacional Cine.docx | [Ver archivo](tareas/compendio-5/modelo-relacional-cine.docx) | Copia sin cambios |
 | Modelo Relacional Cine.pdf | [Ver archivo](tareas/compendio-5/modelo-relacional-cine.pdf) | Copia sin cambios |
 | Transformacion_5_2 (1).pdf | [Ver archivo](tareas/compendio-5/transformacion-5-2-1.pdf) | Copia sin cambios |
 | Compendio de ejercicios 1.pptx | [Ver archivo](tareas/caso-1/compendio-de-ejercicios-1.pptx) | Duplicado referenciado |
 | Compendio ejercicios I - DER Kelvin.pdf | [Ver archivo](tareas/compendio-ejercicios-i-der-kelvin.pdf) | Adaptación o copia depurada documentada |
 | Compendio ejercicios I.pdf | [Ver archivo](tareas/compendio-ejercicios-i.pdf) | Adaptación o copia depurada documentada |
-| Modelo_Relacionar___Alquiler_Coches.pdf | [Ver archivo](tareas/compendio-unidad-4/modelo-relacionar-alquiler-coches.pdf) | Copia sin cambios |
+| Modelo_Relacionar___Alquiler_Coches.pdf | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/modelo-relacional.pdf) | Copia sin cambios |
 | Modificaciones.sql | [Ver archivo](tareas/compendio-unidad-4/modificaciones.sql) | Copia sin cambios |
 | SQL del 8 al 14.sql | [Ver archivo](tareas/compendio-unidad-4/sql-del-8-al-14.sql) | Copia sin cambios |
 | SQL_ALQUILER_COCHES FINAL.sql | [Ver archivo](tareas/compendio-unidad-4/sql-alquiler-coches-final.sql) | Copia sin cambios |
@@ -86,16 +86,16 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 | SQL_Tema2_AlquilerCarros Kelvin.sql | [Ver archivo](tareas/compendio-unidad-4/sql-tema2-alquilercarros-kelvin.sql) | Copia sin cambios |
 | UPDATES-INSERTS.sql | [Ver archivo](tareas/compendio-unidad-4/updates-inserts.sql) | Copia sin cambios |
 | Cuestionario - Kelvin Cesar.pdf | [Ver archivo](tareas/cuestionario-kelvin-cesar.pdf) | Adaptación o copia depurada documentada |
-| Cuestionario 2.docx | [Ver archivo](tareas/cuestionario-2.docx) | Adaptación o copia depurada documentada |
+| Cuestionario 2.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/cuestionario-2.docx) | Adaptación o copia depurada documentada |
 | Cuestionario.docx | [Ver archivo](tareas/cuestionario.docx) | Adaptación o copia depurada documentada |
 | DER Cine 5.1 MR y DICC.pdf | [Ver archivo](tareas/der-cine-5.1-mr-y-dicc.pdf) | Adaptación o copia depurada documentada |
 | Informe del Análisis de Caso 1 - La flotilla de aviones - Final.pdf | [Ver archivo](tareas/informe-del-analisis-de-caso-1-la-flotilla-de-aviones-final.pdf) | Adaptación o copia depurada documentada |
-| Resumen Unidad 1 - BD - Kelvin.docx | [Ver archivo](tareas/resumen-unidad-1-bd-kelvin.docx) | Adaptación o copia depurada documentada |
-| Resumen Unidad 2 - BD - Kelvin.docx | [Ver archivo](tareas/resumen-unidad-2-bd-kelvin.docx) | Adaptación o copia depurada documentada |
+| Resumen Unidad 1 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-1.docx) | Adaptación o copia depurada documentada |
+| Resumen Unidad 2 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-2.docx) | Adaptación o copia depurada documentada |
 | 01_creacion_bd_reservas.sql | [Ver archivo](tareas/tarea-1-unidad-4/01-creacion-bd-reservas.sql) | Copia sin cambios |
 | 02_carga_datos_reservas.sql | [Ver archivo](tareas/tarea-1-unidad-4/02-carga-datos-reservas.sql) | Copia sin cambios |
-| Modelo_Relacional_y_Diccionario_Datos.pdf | [Ver archivo](tareas/tarea-1-unidad-4/modelo-relacional-y-diccionario-datos.pdf) | Copia sin cambios |
-| Modelo_Relacionar - Alquiler_Coches.pdf | [Ver archivo](tareas/compendio-unidad-4/modelo-relacionar-alquiler-coches.pdf) | Duplicado referenciado |
+| Modelo_Relacional_y_Diccionario_Datos.pdf | [Ver archivo](../../06-bases-de-datos/reservas-coches-creacion-datos/modelo-y-diccionario.pdf) | Copia sin cambios |
+| Modelo_Relacionar - Alquiler_Coches.pdf | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/modelo-relacional.pdf) | Duplicado referenciado |
 | SQL_ALQUILER_COCHES.sql | [Ver archivo](tareas/tarea-1-unidad-4/sql-alquiler-coches.sql) | Copia sin cambios |
 | Resumen Unidad 1 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-1.docx) | Adaptación o copia depurada documentada |
 | Resumen Unidad 2 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-2.docx) | Adaptación o copia depurada documentada |

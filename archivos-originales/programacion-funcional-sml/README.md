@@ -38,7 +38,7 @@ Estos documentos no representan necesariamente las versiones finales documentada
 
 ## Archivos publicados
 
-Esta carpeta contiene 52 archivos de trabajo: 44 capturas PNG, una JPG y siete documentos PDF. El listado de archivos de GitHub muestra el conjunto completo; los enlaces siguientes llevan a fichas de aprendizaje que explican el material en su contexto.
+En esta carpeta quedan las capturas y los documentos de trabajo que no tienen otra ubicación en el portafolio. Los seis PDF idénticos a los de las fichas se consultan en su actividad, sin guardar otra copia aquí.
 
 - [Primera lectura guiada: cálculo lambda](../../15-programacion-funcional-sml/calculo-lambda-fundamentos/README.md)
 - [Ejercicios de map e inferencia de tipos](../../15-programacion-funcional-sml/map-inferencia-tipos-sml/README.md)
@@ -144,3 +144,14 @@ Esta carpeta se utiliza únicamente como respaldo académico de los archivos ori
 Las soluciones explicadas de los ejercicios se encuentran en la carpeta principal de Programación Funcional-SML.
 
 Antes de convertir cualquier archivo original en una solución profesional, se debe revisar que no contenga datos personales, calificaciones, matrículas, correos privados o información sensible.
+
+## Documentos conservados en sus fichas
+
+| Nombre publicado anteriormente | Archivo conservado en su actividad |
+|---|---|
+| 4.1 actividad-1-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/calculo-lambda-fundamentos/actividad-calculo-lambda-fundamentos.pdf) |
+| 5.1 actividad-2-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/combinador-y-fibonacci-sml/actividad-combinador-y-fibonacci.pdf) |
+| 14.1 actividad-5-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/estructuras-signaturas-tipos-abstractos-sml/actividad-estructuras-signaturas-tipos-abstractos.pdf) |
+| 16.1 actividad-6-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/listas-perezosas-sml/actividad-listas-perezosas-sml.pdf) |
+| 12.1 actividad-3-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/map-inferencia-tipos-sml/actividad-map-inferencia-tipos.pdf) |
+| 13.1 actividad-4-respuesta.pdf | [Ver PDF](../../15-programacion-funcional-sml/serializacion-arboles-expresion-sml/actividad-serializacion-arboles-expresion.pdf) |
