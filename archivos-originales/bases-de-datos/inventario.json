@@ -16,7 +16,7 @@
     },
     {
       "source": "restaurante_atencion.sql",
-      "target": "archivos-originales/bases-de-datos/2do-parcial/restaurante-atencion.sql",
+      "target": "06-bases-de-datos/restaurante-consultas-segundo-parcial/01-base.sql",
       "sha256": "f776532593be5fcd9d26e68cf94633059169ee61652687a3dcad1aa47daff5bb",
       "reference": "BD-003",
       "publishedSha256": "f776532593be5fcd9d26e68cf94633059169ee61652687a3dcad1aa47daff5bb"
@@ -322,7 +322,7 @@
     },
     {
       "source": "solucion_caso2_bolsa_empleo.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/caso-2/solucion-caso2-bolsa-empleo.sql",
+      "target": "06-bases-de-datos/bolsa-empleo-objetos-sql/solution.sql",
       "sha256": "07cae6f7a52ecaa9a19092df8d4836dcf8e49978fe49723bc0545200a0aae391",
       "reference": "BD-045",
       "publishedSha256": "07cae6f7a52ecaa9a19092df8d4836dcf8e49978fe49723bc0545200a0aae391"
@@ -501,7 +501,7 @@
     },
     {
       "source": "SQL_Alquiler_Coches_Ejercicio2_Kelvin.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-unidad-4/sql-alquiler-coches-ejercicio2-kelvin.sql",
+      "target": "06-bases-de-datos/alquiler-coches-consultas/03-consultas-basicas.sql",
       "sha256": "3d104fd6d4c330cab1602ac112cc11eab4929c25d0e24f5c3444f1f2ea5e493e",
       "reference": "BD-070",
       "publishedSha256": "3d104fd6d4c330cab1602ac112cc11eab4929c25d0e24f5c3444f1f2ea5e493e"
@@ -522,14 +522,14 @@
     },
     {
       "source": "SQL_Introduccion_Informacion_Coches_Kelvin.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-unidad-4/sql-introduccion-informacion-coches-kelvin.sql",
+      "target": "06-bases-de-datos/alquiler-coches-consultas/02-datos.sql",
       "sha256": "6ea7204cf52f6079c3be0a00e6a61296887d2068ba035616bf772e1e14c34e94",
       "reference": "BD-073",
       "publishedSha256": "6ea7204cf52f6079c3be0a00e6a61296887d2068ba035616bf772e1e14c34e94"
     },
     {
       "source": "SQL_Tema2_AlquilerCarros Kelvin.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/compendio-unidad-4/sql-tema2-alquilercarros-kelvin.sql",
+      "target": "06-bases-de-datos/alquiler-coches-consultas/06-consultas-ampliadas.sql",
       "sha256": "7897fc3e14a515d0db6dd598664796f659634111af3098a9d035eade24a493b4",
       "reference": "BD-074",
       "publishedSha256": "7897fc3e14a515d0db6dd598664796f659634111af3098a9d035eade24a493b4"
@@ -599,14 +599,14 @@
     },
     {
       "source": "01_creacion_bd_reservas.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/tarea-1-unidad-4/01-creacion-bd-reservas.sql",
+      "target": "06-bases-de-datos/reservas-coches-creacion-datos/01-creacion.sql",
       "sha256": "ce5ad51cc845e71febfd5c318ad3e217075a64dcdf3905df6ed210f3920c5baf",
       "reference": "BD-083",
       "publishedSha256": "ce5ad51cc845e71febfd5c318ad3e217075a64dcdf3905df6ed210f3920c5baf"
     },
     {
       "source": "02_carga_datos_reservas.sql",
-      "target": "archivos-originales/bases-de-datos/tareas/tarea-1-unidad-4/02-carga-datos-reservas.sql",
+      "target": "06-bases-de-datos/reservas-coches-creacion-datos/02-datos.sql",
       "sha256": "83909345362472159e1662ee6a40f8da1381bd9ae14b5551a5dd97e95e0d8750",
       "reference": "BD-084",
       "publishedSha256": "83909345362472159e1662ee6a40f8da1381bd9ae14b5551a5dd97e95e0d8750"

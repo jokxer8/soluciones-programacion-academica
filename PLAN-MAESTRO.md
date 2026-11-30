@@ -16,7 +16,7 @@ Corte documental verificado: 27 de noviembre de 2026 UTC. 11 de 16 materias docu
 3. Se registraron pruebas de ejercicios y proyectos en entornos acotados. La ruta externa [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) permite practicar el uso de GitHub desde un repositorio propio.
 4. El 27 de noviembre de 2026 se aplicó el estándar de las cuatro preguntas en las 11 materias documentadas y sus guías de apoyo: se actualizaron 127 archivos Markdown en cuatro cambios, sin modificar código, entregas ni evidencias. La [guía de estilo](GUIA-DE-ESTILO.md#en-palabras-simples) define cómo mantenerlo.
 
-5. El 30 de noviembre de 2026 se consolidaron 29 copias idénticas de evidencias de Bases de Datos y Programación Funcional. Se conservaron los archivos de cada actividad y sus rutas se enlazaron desde el catálogo de origen. No cambió la cobertura de materias ni se repitieron las pruebas funcionales.
+5. El 30 de noviembre de 2026 se consolidaron 36 copias idénticas de evidencias y scripts de Bases de Datos y Programación Funcional. Se conservaron los archivos de cada actividad y sus rutas se enlazaron desde el catálogo de origen. No cambió la cobertura de materias ni se repitieron las pruebas funcionales.
 
 ## Tecnologías y resultados comprobados
 

@@ -12,7 +12,7 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 |---|---|---|
 | 2do Examen Kelvin.pdf | [Ver archivo](../../06-bases-de-datos/restaurante-consultas-segundo-parcial/evidencia-segundo-parcial.pdf) | Copia sin cambios |
 | diagrama_restaurante.png | [Ver archivo](../../06-bases-de-datos/restaurante-consultas-segundo-parcial/diagrama.png) | Copia sin cambios |
-| restaurante_atencion.sql | [Ver archivo](2do-parcial/restaurante-atencion.sql) | Copia sin cambios |
+| restaurante_atencion.sql | [Ver archivo](../../06-bases-de-datos/restaurante-consultas-segundo-parcial/01-base.sql) | Copia sin cambios |
 | SQLQueryKelvinCesar.sql | [Ver archivo](2do-parcial/sqlquerykelvincesar.sql) | Copia sin cambios |
 | Primer Parcial - Base De Datos.pdf | [Ver archivo](../../06-bases-de-datos/evaluaciones-evidencia-academica/evidencia-primer-parcial.pdf) | Copia sin cambios |
 | Primer Parcial - Calificacion.png | [Ver archivo](../../06-bases-de-datos/evaluaciones-evidencia-academica/calificacion-primer-parcial.png) | Copia sin cambios |
@@ -54,7 +54,7 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 | Caso 2.docx | [Ver archivo](tareas/caso-2/caso-2.docx) | Copia sin cambios |
 | Caso2 - Bolsa Empleo.pdf | [Ver archivo](../../06-bases-de-datos/bolsa-empleo-objetos-sql/caso-bolsa-empleo.pdf) | Copia sin cambios |
 | informe_caso2_bolsa_empleo.pdf | [Ver archivo](../../06-bases-de-datos/bolsa-empleo-objetos-sql/informe-solucion.pdf) | Copia sin cambios |
-| solucion_caso2_bolsa_empleo.sql | [Ver archivo](tareas/caso-2/solucion-caso2-bolsa-empleo.sql) | Copia sin cambios |
+| solucion_caso2_bolsa_empleo.sql | [Ver archivo](../../06-bases-de-datos/bolsa-empleo-objetos-sql/solution.sql) | Copia sin cambios |
 | 5.1 - Cine.pdf | [Ver archivo](tareas/compendio-5/5.1-cine.pdf) | Copia sin cambios |
 | 5.1 - Cine.xmind | [Ver archivo](tareas/compendio-5/5.1-cine.xmind) | Copia sin cambios |
 | 5.1 Cine DER.xmind | [Ver archivo](tareas/compendio-5/5.1-cine-der.xmind) | Copia sin cambios |
@@ -79,11 +79,11 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 | Modificaciones.sql | [Ver archivo](tareas/compendio-unidad-4/modificaciones.sql) | Copia sin cambios |
 | SQL del 8 al 14.sql | [Ver archivo](tareas/compendio-unidad-4/sql-del-8-al-14.sql) | Copia sin cambios |
 | SQL_ALQUILER_COCHES FINAL.sql | [Ver archivo](tareas/compendio-unidad-4/sql-alquiler-coches-final.sql) | Copia sin cambios |
-| SQL_Alquiler_Coches_Ejercicio2_Kelvin.sql | [Ver archivo](tareas/compendio-unidad-4/sql-alquiler-coches-ejercicio2-kelvin.sql) | Copia sin cambios |
+| SQL_Alquiler_Coches_Ejercicio2_Kelvin.sql | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/03-consultas-basicas.sql) | Copia sin cambios |
 | SQL_ALQUILER_COCHES_INFORMACION.sql | [Ver archivo](tareas/compendio-unidad-4/sql-alquiler-coches-informacion.sql) | Copia sin cambios |
 | SQL_Alquiler_Coches_Kelvin.sql | [Ver archivo](tareas/compendio-unidad-4/sql-alquiler-coches-kelvin.sql) | Copia sin cambios |
-| SQL_Introduccion_Informacion_Coches_Kelvin.sql | [Ver archivo](tareas/compendio-unidad-4/sql-introduccion-informacion-coches-kelvin.sql) | Copia sin cambios |
-| SQL_Tema2_AlquilerCarros Kelvin.sql | [Ver archivo](tareas/compendio-unidad-4/sql-tema2-alquilercarros-kelvin.sql) | Copia sin cambios |
+| SQL_Introduccion_Informacion_Coches_Kelvin.sql | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/02-datos.sql) | Copia sin cambios |
+| SQL_Tema2_AlquilerCarros Kelvin.sql | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/06-consultas-ampliadas.sql) | Copia sin cambios |
 | UPDATES-INSERTS.sql | [Ver archivo](tareas/compendio-unidad-4/updates-inserts.sql) | Copia sin cambios |
 | Cuestionario - Kelvin Cesar.pdf | [Ver archivo](tareas/cuestionario-kelvin-cesar.pdf) | Adaptación o copia depurada documentada |
 | Cuestionario 2.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/cuestionario-2.docx) | Adaptación o copia depurada documentada |
@@ -92,8 +92,8 @@ Este índice relaciona los nombres de los documentos con sus versiones publicada
 | Informe del Análisis de Caso 1 - La flotilla de aviones - Final.pdf | [Ver archivo](tareas/informe-del-analisis-de-caso-1-la-flotilla-de-aviones-final.pdf) | Adaptación o copia depurada documentada |
 | Resumen Unidad 1 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-1.docx) | Adaptación o copia depurada documentada |
 | Resumen Unidad 2 - BD - Kelvin.docx | [Ver archivo](../../06-bases-de-datos/fundamentos-sistemas-bases-datos/resumen-unidad-2.docx) | Adaptación o copia depurada documentada |
-| 01_creacion_bd_reservas.sql | [Ver archivo](tareas/tarea-1-unidad-4/01-creacion-bd-reservas.sql) | Copia sin cambios |
-| 02_carga_datos_reservas.sql | [Ver archivo](tareas/tarea-1-unidad-4/02-carga-datos-reservas.sql) | Copia sin cambios |
+| 01_creacion_bd_reservas.sql | [Ver archivo](../../06-bases-de-datos/reservas-coches-creacion-datos/01-creacion.sql) | Copia sin cambios |
+| 02_carga_datos_reservas.sql | [Ver archivo](../../06-bases-de-datos/reservas-coches-creacion-datos/02-datos.sql) | Copia sin cambios |
 | Modelo_Relacional_y_Diccionario_Datos.pdf | [Ver archivo](../../06-bases-de-datos/reservas-coches-creacion-datos/modelo-y-diccionario.pdf) | Copia sin cambios |
 | Modelo_Relacionar - Alquiler_Coches.pdf | [Ver archivo](../../06-bases-de-datos/alquiler-coches-consultas/modelo-relacional.pdf) | Duplicado referenciado |
 | SQL_ALQUILER_COCHES.sql | [Ver archivo](tareas/tarea-1-unidad-4/sql-alquiler-coches.sql) | Copia sin cambios |
