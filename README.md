@@ -6,8 +6,8 @@
 
 Recorre las materias en orden y encuentra el código, las explicaciones y las evidencias disponibles.
 
-![Materias: 11 de 16 completadas](https://img.shields.io/badge/Materias-11%20de%2016%20completadas-1E3A5F?style=for-the-badge)
-![Pendientes: 5](https://img.shields.io/badge/Pendientes-5-94520B?style=for-the-badge)
+![Materias: 12 de 16 completadas](https://img.shields.io/badge/Materias-12%20de%2016%20completadas-1E3A5F?style=for-the-badge)
+![Pendientes: 4](https://img.shields.io/badge/Pendientes-4-94520B?style=for-the-badge)
 ![Pruebas: Windows y Linux](https://img.shields.io/badge/Pruebas-Windows%20y%20Linux-3A4B63?style=for-the-badge)
 
 [🎓 Ruta académica](#áreas-principales) · [🧪 Proyectos](#proyectos-destacados) · [📖 Guía](GUIA-DE-LECTURA.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [📍 Pendientes](PENDIENTES.md)
@@ -30,7 +30,7 @@ Elige una materia y abre una actividad. En **En palabras simples** encontrarás 
 
 ## Mapa de cobertura académica
 
-![Once materias documentadas: 00 a 08, 10 y 15. Pendientes: 09 y 11 a 14. No mide calificaciones ni ejecuciones.](./assets/diagramas/cobertura-00-15.svg)
+![Doce materias documentadas: 00 a 10 y 15. Pendientes: 11 a 14. No mide calificaciones ni ejecuciones.](./assets/diagramas/cobertura-00-15.svg)
 
 El mapa distingue cobertura documental de ejecución de pruebas. Una materia puede reunir trabajos originales y explicaciones posteriores; la evidencia de cada entrega conserva su alcance.
 
@@ -43,9 +43,10 @@ El mapa distingue cobertura documental de ejecución de pruebas. Una materia pue
 | 🎓 **Aprender en secuencia** | [Índice 00–15](#áreas-principales) y [guía de lectura](GUIA-DE-LECTURA.md). |
 | 🧪 **Revisar pruebas y código** | [C++ en Windows](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/43634987168) y [C/FASM en Linux](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/43634987047). |
 | 🌐 **Practicar redes** | [07 · Fundamentos de Redes](07-fundamentos-de-redes/README.md): fichas, entregas y simulaciones en Packet Tracer. |
+| 📊 **Preparar datos y construir indicadores** | [09 · Inteligencia de Negocios](09-inteligencia-de-negocios/README.md): informes, modelos, mapas y tableros. |
 | 💼 **Evaluar un proyecto** | [Reservas de Hotel](06-bases-de-datos/hotel-reservas-proyecto-final) y [Gestión de países](02-fundamentos-sistemas-computacionales/proyecto-final-paises). |
 
-**Indicador documental:** 11 de 16 materias completadas dentro del alcance publicado; 5 pendientes. Las ejecuciones enlazadas cubren solo los ejercicios correspondientes. La sección «En palabras simples» mide cobertura editorial, no ejercicios ejecutados ni resultados de aprendizaje medidos.
+**Indicador documental:** 12 de 16 materias completadas dentro del alcance publicado; 4 pendientes. Las ejecuciones enlazadas cubren solo los ejercicios correspondientes. La sección «En palabras simples» mide cobertura editorial, no ejercicios ejecutados ni resultados de aprendizaje medidos.
 
 ## Explorar el portafolio
 
@@ -82,7 +83,7 @@ El código y los documentos permiten seguir mi práctica con distintos paradigma
 | [06 - Bases de Datos](06-bases-de-datos) | Modelado, normalización, consultas SQL y proyecto de hotel. | Completado |
 | [07 - Fundamentos de Redes](07-fundamentos-de-redes) | 15 fichas, [entregas](07-fundamentos-de-redes/tareas/README.md), [7 simuladores](07-fundamentos-de-redes/simuladores/README.md) y proyecto multisede con RIPv2. | Completado |
 | [08 - Sistemas Operativos](08-sistemas-operativos) | Programa, tareas teóricas y prácticas; exposición de Shell y proyecto NEXO Linux con kernel personalizado y syscall comprobada. | Completado |
-| [09 - Inteligencia de Negocios](09-inteligencia-de-negocios) | Materia planificada; contenido pendiente. | Pendiente |
+| [09 - Inteligencia de Negocios](09-inteligencia-de-negocios) | Nueve fichas: calidad de datos, ETL, modelo estrella, Power BI y casos Streaming, Clínica, RegaloMundo, NovaRetail y Appol. | Completado |
 | [10 - Introducción a la Ingeniería de Software](10-introduccion-a-la-ingenieria-de-software) | Programa, ocho presentaciones de apoyo, tres PDF propios, proyectos, competencias y simulador de práctica; las evidencias de evaluación se excluyen. | Completado |
 | [11 - Arquitectura de Software](11-arquitectura-de-software) | Materia planificada; contenido pendiente. | Pendiente |
 | [12 - Programación Web](12-programacion-web) | Materia planificada; contenido pendiente. | Pendiente |
@@ -108,7 +109,7 @@ Las carpetas numeradas siguen el orden académico. Las materias sin contenido es
 06-bases-de-datos/
 07-fundamentos-de-redes/ (tareas, estudio, siete simuladores y proyecto multisede)
 08-sistemas-operativos/ (programa, actividades, evidencias y proyectos)
-09-inteligencia-de-negocios/ (pendiente)
+09-inteligencia-de-negocios/
 10-introduccion-a-la-ingenieria-de-software/ (programa, material docente, actividades, proyectos y recursos)
 11-arquitectura-de-software/ (pendiente)
 12-programacion-web/ (pendiente)

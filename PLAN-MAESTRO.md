@@ -8,7 +8,7 @@
 Documentar, evidenciar y enseñar lo realizado en la ruta 00–15. Cada materia orienta desde «En palabras simples» hacia el desarrollo, los archivos y las evidencias disponibles. Las fichas responden qué justifica cada tema, para qué sirve, cómo se aplica y cuándo conviene usarlo. En capítulos con varios temas, cada uno tiene sus propias cuatro respuestas. Las mejoras didácticas posteriores se identifican aparte de las entregas originales.
 
 ## Estado actual
-Corte documental verificado: 27 de noviembre de 2026 UTC. 11 de 16 materias documentadas: 00–08, 10 y 15. Pendientes: 09 y 11–14. El estado describe la cobertura pública del portafolio, no la calificación de la materia ni que se haya vuelto a ejecutar cada ejercicio. En 04, la Práctica 3 no se presentó; el desarrollo complementario se identifica como tal.
+Corte documental: 1 de diciembre de 2026. 12 de 16 materias documentadas: 00–10 y 15. Pendientes: 11–14. El estado describe la cobertura pública del portafolio, no la calificación de la materia ni que se haya vuelto a ejecutar cada ejercicio. En 04, la Práctica 3 no se presentó; el desarrollo complementario se identifica como tal.
 
 ## Historia y decisiones
 1. Se organizó el material en una ruta numerada y se preservaron las entregas disponibles y los créditos.

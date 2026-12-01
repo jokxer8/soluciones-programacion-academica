@@ -2,7 +2,7 @@
 
 [Inicio](README.md) · [Materias](README.md#áreas-principales) · [Tablero del hotel](https://github.com/users/jokxer8/projects/1)
 
-El índice contiene las materias 00–15 en el orden académico. Once materias tienen actividades o evidencias publicadas: 00–08, 10 y 15. La materia 04 está completada dentro del alcance documental publicado; la Práctica 3 no fue presentada y tiene un desarrollo didáctico complementario identificado. Las materias 09 y 11–14 siguen como espacios pendientes.
+El índice contiene las materias 00–15 en el orden académico. Doce materias tienen actividades o evidencias publicadas: 00–10 y 15. La materia 04 está completada dentro del alcance documental publicado; la Práctica 3 no fue presentada y tiene un desarrollo didáctico complementario identificado. Las materias 11–14 siguen como espacios pendientes.
 
 ## En palabras simples
 
@@ -16,7 +16,6 @@ Estas carpetas son espacios reservados. Se incorporará contenido cuando se disp
 
 | Posición | Materia | Estado |
 |---:|---|---|
-| 09 | [Inteligencia de Negocios](09-inteligencia-de-negocios) | Sin material publicado |
 | 11 | [Arquitectura de Software](11-arquitectura-de-software) | Sin material publicado |
 | 12 | [Programación Web](12-programacion-web) | Sin material publicado |
 | 13 | [Introducción a la Inteligencia Artificial](13-introduccion-a-la-inteligencia-artificial) | Sin material publicado |
