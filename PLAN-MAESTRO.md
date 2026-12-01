@@ -20,6 +20,8 @@ Corte documental verificado: 27 de noviembre de 2026 UTC. 11 de 16 materias docu
 
 ## Tecnologías y resultados comprobados
 
+En [Fundamentos de Redes](07-fundamentos-de-redes/README.md#ruta-de-aprendizaje) se distinguen la formación complementaria Cisco, las entregas originales y las simulaciones. La constancia no altera la cobertura de materias.
+
 | Tecnología y finalidad | Evidencia | Límite |
 |---|---|---|
 | C++ y MSVC en Windows, para ejercicios de algoritmia | [53 casos correctos: 32 de cinco programas originales y 21 de dos soluciones nuevas del parcial](00-introduccion-a-la-algoritmia/VALIDACION.md) | Batería del código publicado, no ejecución de todas las entregas históricas. |

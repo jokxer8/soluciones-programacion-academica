@@ -31,6 +31,10 @@
 
 ## Ruta de aprendizaje
 
+**Formación complementaria:** completé **CCNA: Introduction to Networks**, de Cisco Networking Academy. [Ficha de la constancia](https://github.com/jokxer8/jokxer8/blob/main/CERTIFICACIONES.md#ccna-introduction-to-networks). Es evidencia de finalización del curso, no del examen profesional CCNA ni del resultado de estas entregas.
+
+Para revisar una práctica, identifica la topología y el resultado esperado; después abre la entrega o simulador enlazado. Por ejemplo, una prueba de conectividad entre dos equipos demuestra que se alcanzaron en ese escenario, no que todas las rutas o los permisos sean correctos.
+
 | Tramo | Qué practicar | Empieza aquí |
 |---|---|---|
 | 1 · Reconocer | Hosts, switches, routers, LAN, WAN y medios | [Anatomía](actividades/01-anatomia-visual/README.md) · [Packet Tracer](actividades/02-explorar-packet-tracer/README.md) |
