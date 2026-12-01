@@ -1,0 +1,34 @@
+table Analisis
+	lineageTag: 0f253ca3-b85f-4d08-a9bd-61dd4d4db7ce
+
+	column Tipo
+		dataType: string
+		lineageTag: 712ae756-06ba-4ed0-9107-e22c5bcbcc4d
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Pregunta
+		dataType: string
+		lineageTag: 0b456fa9-3d77-4d0d-928b-18b4dc6da972
+		summarizeBy: none
+		sourceColumn: Pregunta
+
+	column Aplicacion
+		dataType: string
+		lineageTag: 444dbb17-0b42-4329-b7e9-ba2fc72c5382
+		summarizeBy: none
+		sourceColumn: Aplicacion
+
+	column Evidencia
+		dataType: string
+		lineageTag: 5bc94f91-20cd-4c03-8b40-c2a7b98a4c71
+		summarizeBy: none
+		sourceColumn: Evidencia
+
+	partition Analisis = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Tipo" = text, #"Pregunta" = text, #"Aplicacion" = text, #"Evidencia" = text], {{"Descriptivo", "¿Qué ocurrió?", "Resume horas de reproducción y resultados.", "Identificado en los indicadores del caso"}, {"Diagnóstico", "¿Por qué ocurrió?", "Investigar causas de abandono y cancelación.", "Propuesto; aplicación no documentada"}, {"Exploratorio", "¿Qué patrones existen?", "Explora hábitos de reproducción y tendencias sociales.", "Identificado en el caso"}, {"Predictivo", "¿Qué podría ocurrir?", "Estima demanda futura de contenido.", "Explícito en el caso"}, {"Prescriptivo", "¿Qué acción conviene?", "Selecciona recomendaciones dinámicas para la interfaz.", "Función identificada; sin optimización detallada"}})
+				in
+				    Source

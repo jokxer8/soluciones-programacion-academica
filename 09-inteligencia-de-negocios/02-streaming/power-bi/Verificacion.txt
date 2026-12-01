@@ -1,0 +1,3 @@
+37 archivos de proyecto y definición del modelo validados con esquemas públicos de Microsoft.
+27 visuales revisados: campos y límites de página correctos.
+Carga del modelo, cálculo DAX, consultas M y apariencia en Power BI Desktop pendientes de comprobar en la aplicación.

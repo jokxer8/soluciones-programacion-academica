@@ -1,0 +1,28 @@
+table Herramientas
+	lineageTag: 1bced40c-ef45-4952-b09d-4fa11a584854
+
+	column Herramienta
+		dataType: string
+		lineageTag: 928251c4-29eb-49c6-aa89-89a6dc0f5187
+		summarizeBy: none
+		sourceColumn: Herramienta
+
+	column Funcion
+		dataType: string
+		lineageTag: 8baefd44-cb68-4913-adbc-60905b9d1570
+		summarizeBy: none
+		sourceColumn: Funcion
+
+	column Alcance
+		dataType: string
+		lineageTag: 5558e7f3-8ce4-489e-95b4-d329c3c7de97
+		summarizeBy: none
+		sourceColumn: Alcance
+
+	partition Herramientas = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Herramienta" = text, #"Funcion" = text, #"Alcance" = text], {{"Google Analytics", "Medición de eventos e interacciones digitales", "Requiere instrumentación; no recopila por sí solo todos los comentarios sociales."}, {"Apache Hadoop", "Almacenamiento y procesamiento distribuido", "No garantiza por sí solo recomendaciones de baja latencia. La arquitectura de tiempo real no se detalla."}})
+				in
+				    Source

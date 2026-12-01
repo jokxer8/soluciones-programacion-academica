@@ -1,0 +1,46 @@
+table Propuestas
+	lineageTag: f578a8d8-d035-4a89-a315-1f6e2bf15ae7
+
+	column Propuesta
+		dataType: string
+		lineageTag: f47ff422-08aa-4004-a380-286cb542e613
+		summarizeBy: none
+		sourceColumn: Propuesta
+
+	column Variables
+		dataType: string
+		lineageTag: aa71a2c4-971c-4253-a97b-14129deb8ee9
+		summarizeBy: none
+		sourceColumn: Variables
+
+	column Fuente
+		dataType: string
+		lineageTag: 7db6081d-75da-4968-b76a-067b2b20a150
+		summarizeBy: none
+		sourceColumn: Fuente
+
+	column Decision
+		dataType: string
+		lineageTag: 4ce9587d-ec84-4773-bd35-26d4cc2fb0e4
+		summarizeBy: none
+		sourceColumn: Decision
+
+	column Validacion
+		dataType: string
+		lineageTag: 176927ab-d711-4dbb-93ea-ffbbac46310d
+		summarizeBy: none
+		sourceColumn: Validacion
+
+	column Condicion
+		dataType: string
+		lineageTag: d9fafb8d-bdb2-4a52-a957-2c4e64ff72f7
+		summarizeBy: none
+		sourceColumn: Condicion
+
+	partition Propuestas = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Propuesta" = text, #"Variables" = text, #"Fuente" = text, #"Decision" = text, #"Validacion" = text, #"Condicion" = text], {{"Calidad técnica", "Dispositivo, errores, tiempo de inicio y pausas por carga", "Registros del reproductor y del servicio", "Corregir fricción técnica antes de atribuirla al contenido", "Fallos por sesión, abandono tras errores y retención", "Propuesta del grupo"}, {"Interacción con contenido", "Pausas, retrocesos, avances y finalización", "Eventos del reproductor", "Ajustar recomendaciones interpretando patrones en contexto", "Finalización y continuidad tras recomendaciones", "Propuesta del grupo"}, {"Contexto de consumo", "Horario, día, idioma y ubicación aproximada autorizada", "Perfil y eventos de sesión", "Adaptar recomendaciones a sesiones y preferencias regionales", "Inicio de reproducción y satisfacción por contexto", "Propuesta del grupo"}, {"Satisfacción y cancelación", "Encuestas voluntarias, incidencias y motivos declarados", "Encuestas, soporte y flujo de cancelación", "Distinguir problemas de precio, catálogo y calidad", "Motivos recurrentes, resolución y retención posterior", "Propuesta del grupo"}, {"Catálogo y exposición", "Género, duración, idioma, disponibilidad e impresiones", "Catálogo y registro de recomendaciones mostradas", "Separar falta de interés de falta de exposición", "Reproducciones por impresión, diversidad y satisfacción", "Propuesta del grupo"}})
+				in
+				    Source

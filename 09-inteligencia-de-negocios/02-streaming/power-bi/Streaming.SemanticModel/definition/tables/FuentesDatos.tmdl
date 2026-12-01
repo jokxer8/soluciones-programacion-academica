@@ -1,0 +1,34 @@
+table FuentesDatos
+	lineageTag: bfea08ea-0469-43f6-a381-96d13a76c0eb
+
+	column Tipo
+		dataType: string
+		lineageTag: cdea0e60-f6be-48de-9614-1a9bd6dda7f2
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Dato
+		dataType: string
+		lineageTag: bb696eef-5deb-4618-9f53-559d0c7cd812
+		summarizeBy: none
+		sourceColumn: Dato
+
+	column Origen
+		dataType: string
+		lineageTag: 9ae9916a-26ae-4333-85c0-7a3db4f33c90
+		summarizeBy: none
+		sourceColumn: Origen
+
+	column Evidencia
+		dataType: string
+		lineageTag: 9a021f86-48e4-44e1-be2e-b998a4091949
+		summarizeBy: none
+		sourceColumn: Evidencia
+
+	partition FuentesDatos = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Tipo" = text, #"Dato" = text, #"Origen" = text, #"Evidencia" = text], {{"Estructurados", "Historial y horas de reproducción", "Actividad interna de la plataforma", "Descritos en el caso"}, {"No estructurados", "Textos de comentarios, publicaciones y menciones", "Redes sociales", "Descritos en el caso"}, {"Estructurados", "Recuentos de interacciones y reacciones", "Registros sociales codificados", "Clasificación según representación"}, {"Semiestructurados", "Eventos y respuestas en JSON", "Registros y servicios de integración", "Posibilidad técnica; formato no confirmado"}})
+				in
+				    Source

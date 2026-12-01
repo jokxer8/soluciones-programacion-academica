@@ -1,0 +1,46 @@
+table Resultados
+	lineageTag: 00361756-7359-487e-b9f0-a8f478a6c88d
+
+	measure 'Mejora personalización' = CALCULATE(MAX(Resultados[Mejora]), REMOVEFILTERS(Resultados), Resultados[Indicador] = "Personalización")
+		formatString: 0%
+		lineageTag: b0509fea-da0d-412a-a127-05baa6bdfc5f
+
+	measure 'Mejora retención' = CALCULATE(MAX(Resultados[Mejora]), REMOVEFILTERS(Resultados), Resultados[Indicador] = "Retención")
+		formatString: 0%
+		lineageTag: c314d17a-1485-4a07-9cfb-65e9c5ab13f8
+
+	measure 'Estado horas' = "Sin cifra"
+		lineageTag: 90548f2c-4090-4beb-9008-197e9800ee42
+
+	column Indicador
+		dataType: string
+		lineageTag: 8e0d38fe-67da-4500-b377-c4992403fd3a
+		summarizeBy: none
+		sourceColumn: Indicador
+
+	column Mejora
+		dataType: double
+		formatString: 0%
+		lineageTag: 7c476892-cfbb-4af6-b479-0cac67f92abe
+		summarizeBy: none
+		sourceColumn: Mejora
+
+	column Resultado
+		dataType: string
+		lineageTag: afe9f549-8992-42b0-be23-7d2bb1eb1275
+		summarizeBy: none
+		sourceColumn: Resultado
+
+	column Limitacion
+		dataType: string
+		lineageTag: 01c5915c-3710-41b2-90b4-2433cbfdde79
+		summarizeBy: none
+		sourceColumn: Limitacion
+
+	partition Resultados = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Indicador" = text, #"Mejora" = nullable number, #"Resultado" = text, #"Limitacion" = text], {{"Personalización", 0.3, "Mejora del 30 % en efectividad y relevancia", "Sin indicador operativo, base inicial ni método de medición."}, {"Retención", 0.1, "Incremento del 10 % en la tasa de retención", "No se distingue cambio relativo de puntos porcentuales. No equivale a una reducción del churn del 10 %."}, {"Horas de reproducción", null, "Aumento significativo reportado, sin cifra", "No se indican horas, porcentaje, período ni prueba estadística."}})
+				in
+				    Source

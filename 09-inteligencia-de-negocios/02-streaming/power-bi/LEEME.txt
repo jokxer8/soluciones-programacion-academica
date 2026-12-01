@@ -1,0 +1,42 @@
+PANEL DE POWER BI — CASO 5 STREAMING
+
+CONTENIDO
+01 Resultados del caso: tarjetas de 30 % y 10 %, aumento de horas sin cifra y limitaciones.
+02 Tipos de análisis y herramientas: filtro por análisis y tablas de evidencia.
+03 Propuestas de mejora: filtro de iniciativas, variables, fuentes y métricas de validación.
+04 Datos y referencias: clasificación de datos y trazabilidad.
+
+CÓMO ABRIR
+1. Extrae TODO el ZIP en una misma carpeta. No abras solo el archivo PBIP desde el ZIP.
+2. Usa una versión actual de Power BI Desktop y abre Streaming_Caso5.pbip.
+3. Pulsa Inicio > Actualizar para materializar las seis tablas incluidas en el modelo.
+   No necesitas Excel, rutas externas, cuentas ni conexiones a Internet para los datos.
+4. Cambia de página con las pestañas inferiores. En las páginas 02, 03 y 04 utiliza los
+   filtros desplegables. Borra la selección para volver a ver todos los registros.
+5. Si necesitas entregar un PBIX, usa Archivo > Guardar como y selecciona ese formato.
+
+ALCANCE Y COMPROBACIÓN
+Es un proyecto PBIP/PBIR editable, no un archivo PBIX. Se revisan referencias y estructura
+contra esquemas públicos de Microsoft. No se ha abierto ni renderizado en Power BI Desktop,
+porque esa aplicación no está disponible en este entorno. La comprobación de carga y diseño
+en Power BI queda pendiente; los esquemas no garantizan la ejecución del modelo ni de los visuales.
+
+DATOS Y MÉTRICAS
+Las seis tablas se incluyen en consultas M autocontenidas. No hay datos simulados.
+Resultados[Mejora] almacena 0,30 y 0,10, formateados como porcentajes. Las horas usan null,
+no cero. Las tarjetas numéricas usan medidas DAX, y la tarjeta de horas muestra “Sin cifra”.
+Los porcentajes no se suman ni se presentan como tasas absolutas. El caso no especifica si
+la mejora de retención es relativa o en puntos porcentuales. No se calcula churn.
+No hay series temporales ni datos de usuarios: el caso no los proporciona.
+Las tablas temáticas son independientes, sin uniones artificiales. Los filtros actúan sobre
+su tabla temática; las tarjetas de resultados mantienen los indicadores generales del caso.
+
+FUENTE
+Informe final del grupo Business Accelerators: Caso_5_version_limpia.docx y guía docente
+Caso 5 Práctica grupal Streaming. Las propuestas se identifican como tales.
+Integrantes: Kelvin Del Castillo, integrante del equipo, Radhames Rodríguez y integrante del equipo.
+Los roles individuales deben verificarse antes de la entrega.
+
+FORMATO OFICIAL
+https://learn.microsoft.com/power-bi/developer/projects/projects-overview
+https://learn.microsoft.com/power-bi/developer/projects/projects-report

@@ -1,0 +1,214 @@
+{
+  "Resultados": {
+    "columnas": [
+      "Indicador",
+      "Mejora",
+      "Resultado",
+      "Limitacion"
+    ],
+    "filas": [
+      [
+        "Personalización",
+        0.3,
+        "Mejora del 30 % en efectividad y relevancia",
+        "Sin indicador operativo, base inicial ni método de medición."
+      ],
+      [
+        "Retención",
+        0.1,
+        "Incremento del 10 % en la tasa de retención",
+        "No se distingue cambio relativo de puntos porcentuales. No equivale a una reducción del churn del 10 %."
+      ],
+      [
+        "Horas de reproducción",
+        null,
+        "Aumento significativo reportado, sin cifra",
+        "No se indican horas, porcentaje, período ni prueba estadística."
+      ]
+    ]
+  },
+  "Analisis": {
+    "columnas": [
+      "Tipo",
+      "Pregunta",
+      "Aplicacion",
+      "Evidencia"
+    ],
+    "filas": [
+      [
+        "Descriptivo",
+        "¿Qué ocurrió?",
+        "Resume horas de reproducción y resultados.",
+        "Identificado en los indicadores del caso"
+      ],
+      [
+        "Diagnóstico",
+        "¿Por qué ocurrió?",
+        "Investigar causas de abandono y cancelación.",
+        "Propuesto; aplicación no documentada"
+      ],
+      [
+        "Exploratorio",
+        "¿Qué patrones existen?",
+        "Explora hábitos de reproducción y tendencias sociales.",
+        "Identificado en el caso"
+      ],
+      [
+        "Predictivo",
+        "¿Qué podría ocurrir?",
+        "Estima demanda futura de contenido.",
+        "Explícito en el caso"
+      ],
+      [
+        "Prescriptivo",
+        "¿Qué acción conviene?",
+        "Selecciona recomendaciones dinámicas para la interfaz.",
+        "Función identificada; sin optimización detallada"
+      ]
+    ]
+  },
+  "Propuestas": {
+    "columnas": [
+      "Propuesta",
+      "Variables",
+      "Fuente",
+      "Decision",
+      "Validacion",
+      "Condicion"
+    ],
+    "filas": [
+      [
+        "Calidad técnica",
+        "Dispositivo, errores, tiempo de inicio y pausas por carga",
+        "Registros del reproductor y del servicio",
+        "Corregir fricción técnica antes de atribuirla al contenido",
+        "Fallos por sesión, abandono tras errores y retención",
+        "Propuesta del grupo"
+      ],
+      [
+        "Interacción con contenido",
+        "Pausas, retrocesos, avances y finalización",
+        "Eventos del reproductor",
+        "Ajustar recomendaciones interpretando patrones en contexto",
+        "Finalización y continuidad tras recomendaciones",
+        "Propuesta del grupo"
+      ],
+      [
+        "Contexto de consumo",
+        "Horario, día, idioma y ubicación aproximada autorizada",
+        "Perfil y eventos de sesión",
+        "Adaptar recomendaciones a sesiones y preferencias regionales",
+        "Inicio de reproducción y satisfacción por contexto",
+        "Propuesta del grupo"
+      ],
+      [
+        "Satisfacción y cancelación",
+        "Encuestas voluntarias, incidencias y motivos declarados",
+        "Encuestas, soporte y flujo de cancelación",
+        "Distinguir problemas de precio, catálogo y calidad",
+        "Motivos recurrentes, resolución y retención posterior",
+        "Propuesta del grupo"
+      ],
+      [
+        "Catálogo y exposición",
+        "Género, duración, idioma, disponibilidad e impresiones",
+        "Catálogo y registro de recomendaciones mostradas",
+        "Separar falta de interés de falta de exposición",
+        "Reproducciones por impresión, diversidad y satisfacción",
+        "Propuesta del grupo"
+      ]
+    ]
+  },
+  "Herramientas": {
+    "columnas": [
+      "Herramienta",
+      "Funcion",
+      "Alcance"
+    ],
+    "filas": [
+      [
+        "Google Analytics",
+        "Medición de eventos e interacciones digitales",
+        "Requiere instrumentación; no recopila por sí solo todos los comentarios sociales."
+      ],
+      [
+        "Apache Hadoop",
+        "Almacenamiento y procesamiento distribuido",
+        "No garantiza por sí solo recomendaciones de baja latencia. La arquitectura de tiempo real no se detalla."
+      ]
+    ]
+  },
+  "FuentesDatos": {
+    "columnas": [
+      "Tipo",
+      "Dato",
+      "Origen",
+      "Evidencia"
+    ],
+    "filas": [
+      [
+        "Estructurados",
+        "Historial y horas de reproducción",
+        "Actividad interna de la plataforma",
+        "Descritos en el caso"
+      ],
+      [
+        "No estructurados",
+        "Textos de comentarios, publicaciones y menciones",
+        "Redes sociales",
+        "Descritos en el caso"
+      ],
+      [
+        "Estructurados",
+        "Recuentos de interacciones y reacciones",
+        "Registros sociales codificados",
+        "Clasificación según representación"
+      ],
+      [
+        "Semiestructurados",
+        "Eventos y respuestas en JSON",
+        "Registros y servicios de integración",
+        "Posibilidad técnica; formato no confirmado"
+      ]
+    ]
+  },
+  "Referencias": {
+    "columnas": [
+      "Fuente",
+      "Uso",
+      "Enlace"
+    ],
+    "filas": [
+      [
+        "Informe final Business Accelerators",
+        "Síntesis de respuestas, conclusiones y propuestas",
+        "Caso_5_version_limpia.docx"
+      ],
+      [
+        "Guía de práctica grupal Caso 5",
+        "Enunciado y resultados reportados",
+        "Caso 5 Práctica grupal Streaming.docx"
+      ],
+      [
+        "Apache Software Foundation",
+        "Papel de Hadoop y MapReduce",
+        "https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html"
+      ],
+      [
+        "Google for Developers",
+        "Informes en tiempo real de Analytics",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1/realtime-basics"
+      ],
+      [
+        "IBM Think",
+        "Tipos de análisis y decisiones basadas en datos",
+        "https://www.ibm.com/think/topics/data-driven-decision-making"
+      ],
+      [
+        "IBM Think",
+        "Análisis prescriptivo",
+        "https://www.ibm.com/think/topics/prescriptive-analytics"
+      ]
+    ]
+  }
+}

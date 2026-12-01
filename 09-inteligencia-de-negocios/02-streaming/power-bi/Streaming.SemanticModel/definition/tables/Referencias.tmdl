@@ -1,0 +1,28 @@
+table Referencias
+	lineageTag: 94dda113-1506-4cca-a4fc-68a81f91e23b
+
+	column Fuente
+		dataType: string
+		lineageTag: ba2240f2-4ff4-44d1-9b9f-57024cbe7663
+		summarizeBy: none
+		sourceColumn: Fuente
+
+	column Uso
+		dataType: string
+		lineageTag: 4f5ddaec-aa35-4ff6-9268-cad8957fa6b3
+		summarizeBy: none
+		sourceColumn: Uso
+
+	column Enlace
+		dataType: string
+		lineageTag: 87250213-d7a6-43b1-8106-71c8460c45ee
+		summarizeBy: none
+		sourceColumn: Enlace
+
+	partition Referencias = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [#"Fuente" = text, #"Uso" = text, #"Enlace" = text], {{"Informe final Business Accelerators", "Síntesis de respuestas, conclusiones y propuestas", "Caso_5_version_limpia.docx"}, {"Guía de práctica grupal Caso 5", "Enunciado y resultados reportados", "Caso 5 Práctica grupal Streaming.docx"}, {"Apache Software Foundation", "Papel de Hadoop y MapReduce", "https://hadoop.apache.org/docs/stable/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html"}, {"Google for Developers", "Informes en tiempo real de Analytics", "https://developers.google.com/analytics/devguides/reporting/data/v1/realtime-basics"}, {"IBM Think", "Tipos de análisis y decisiones basadas en datos", "https://www.ibm.com/think/topics/data-driven-decision-making"}, {"IBM Think", "Análisis prescriptivo", "https://www.ibm.com/think/topics/prescriptive-analytics"}})
+				in
+				    Source
