@@ -1,0 +1,4 @@
+cita_id,especialidad,hora_cita,hora_atencion,estado_calidad
+EJ-001,Cardiología,08:00,08:30,pasa
+EJ-002,Pediatría,09:00,,revisar
+EJ-003,Medicina general,09:30,09:45,pasa
