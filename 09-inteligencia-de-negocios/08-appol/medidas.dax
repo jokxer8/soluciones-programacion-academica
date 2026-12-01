@@ -1,0 +1,24 @@
+// Extracto de 11 medidas del modelo del ejercicio Appol.
+// Requiere una tabla Ventas con el esquema citado en README; no incluye datos.
+
+Ventas totales = SUM(Ventas[Monto de ventas])
+
+Gastos totales = SUM(Ventas[Gastos])
+
+Utilidad total = SUM(Ventas[Utilidad])
+
+Margen = DIVIDE([Utilidad total], [Ventas totales])
+
+Participación = DIVIDE([Ventas totales], CALCULATE([Ventas totales], ALLSELECTED(Ventas[Categoría])))
+
+Ventas año base = VAR A = MAX(Ventas[Año]) RETURN IF(NOT ISBLANK(A), CALCULATE([Ventas totales], Ventas[Año] = A))
+
+Ventas año anterior = VAR A = MAX(Ventas[Año]) RETURN IF(NOT ISBLANK(A), CALCULATE([Ventas totales], Ventas[Año] = A - 1))
+
+Variación interanual = VAR Anterior = [Ventas año anterior] RETURN DIVIDE([Ventas año base] - Anterior, Anterior)
+
+Ventas acumuladas = VAR Corte = MAX(Ventas[Inicio trimestre]) RETURN CALCULATE([Ventas totales], FILTER(ALLSELECTED(Ventas[Inicio trimestre]), Ventas[Inicio trimestre] <= Corte))
+
+Regiones activas = DISTINCTCOUNT(Ventas[Región])
+
+Registros comerciales = COUNTROWS(Ventas)
