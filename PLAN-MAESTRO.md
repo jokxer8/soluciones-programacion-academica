@@ -31,7 +31,7 @@ En [Fundamentos de Redes](07-fundamentos-de-redes/README.md#ruta-de-aprendizaje)
 | GitHub Actions, para repetir compilaciones y pruebas | Enlaces a ejecuciones en los informes de Windows, Linux y reservas. | No cubre todas las guías ni los simuladores. |
 
 ## Pendientes y próximos hitos
-1. Añadir una materia solo cuando esté disponible el material y se autorice publicarlo. Mantener Inteligencia de Negocios pendiente hasta recibir y aprobar su carpeta.
+1. Añadir una materia solo cuando esté disponible el material y se autorice publicarlo.
 2. Documentar cómo reproducir las prácticas SQL en sus esquemas, y completar el recorrido visual de Reservas de Hotel según [los pendientes](PENDIENTES.md).
 
 ## Sugerencias
