@@ -4,7 +4,7 @@
 
 ## Contraste con las fuentes
 
-Se revisaron 242 archivos de origen, no 242 entregas. El archivo privado de control distingue versiones del mismo trabajo, copias exactas, entregas, cachés y fuentes auxiliares. El proyecto de trabajo en ChatGPT sirvió para contrastar el alcance de NovaRetail, Appol y los aportes en la práctica de minería. No se publican conversaciones, capturas de evaluaciones ni accesos privados.
+Se revisaron 242 archivos de origen, no 242 entregas. El archivo privado de control distingue versiones del mismo trabajo, copias exactas, entregas, cachés y fuentes auxiliares. Las notas de trabajo permitieron contrastar el alcance de NovaRetail y Appol y distinguir los aportes de la práctica de minería. No se publican conversaciones, capturas de evaluaciones ni accesos privados.
 
 | Clasificación de origen | Archivos |
 |---|---:|
