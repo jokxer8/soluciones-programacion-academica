@@ -51,6 +51,15 @@ En los ejemplos, un porcentaje de 10 % se calcula multiplicando por 0.10. Los im
 
 En [07 · Fundamentos de Redes](07-fundamentos-de-redes/README.md), empieza por la ficha en palabras simples y abre después la entrega o el [simulador](07-fundamentos-de-redes/simuladores/README.md). Los registros de clase muestran qué se probó; que un archivo esté disponible para descargar no significa que se haya vuelto a ejecutar para publicarlo.
 
+## Inteligencia de Negocios: de la pregunta al indicador
+
+1. Elige una pregunta de [Streaming](09-inteligencia-de-negocios/02-streaming/README.md) o [RegaloMundo](09-inteligencia-de-negocios/06-regalomundo/README.md).
+2. Identifica el origen y el nivel de detalle de cada fila. Una transacción no equivale necesariamente a un cliente único.
+3. Lee primero la definición del indicador; luego identifica qué filtros lo cambian. Un PDF muestra un corte, no permite interactuar con los datos.
+4. Si vas a abrir un editable, mira qué incluye el [inventario](09-inteligencia-de-negocios/INVENTARIO.md). No rellenes fuentes no verificadas con supuestos.
+
+**Comprobación de lectura:** anota qué cuenta el indicador, de dónde salen sus datos y una conclusión que el material no permite sacar.
+
 ## Ejemplos, pruebas y estados
 
 - **¿Por qué?** Ver un ejemplo, ejecutar una prueba y documentar una materia son trabajos distintos.
