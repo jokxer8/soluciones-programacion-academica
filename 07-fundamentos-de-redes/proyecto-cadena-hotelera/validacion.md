@@ -34,3 +34,12 @@ Fuente: informe del proyecto, 22 de noviembre de 2026, apartados de diseño y va
 ### Cómo leer la evidencia P05
 
 La página 19, figuras 14–16, distingue tres momentos. Antes del corte, la traza sale por Tránsito. Durante la convergencia todavía aparece una respuesta de Tránsito, seguida por saltos de Atención y Reservas; esa captura no representa una traza estable completa del camino alternativo calculado. Después de restablecer E2, la tabla del router central vuelve a mostrar Tránsito como siguiente salto. No se midió el tiempo de convergencia. [Abrir las figuras originales](documentos/evidencia-original-cadena-hotelera.pdf).
+
+## Cómo leer una prueba sin confundir diseño y resultado
+
+- **¿Por qué?** Dibujar un enlace no demuestra que el tráfico lo utilice.
+- **¿Para qué?** Para saber qué permite afirmar cada evidencia de Packet Tracer.
+- **¿Cómo?** Elige una fila de la matriz; anota origen, destino y escenario. Si se usó ping, distingue una respuesta puntual de la estabilidad de una ruta.
+- **¿Cuándo usarlo?** Antes de citar un resultado del proyecto o al comparar cambios propios en una copia.
+
+**Comprobación:** explica qué demuestra la fila y qué prueba faltaría para IPv6, recuperación de enlace o despliegue real. Esta lectura no añade pruebas ejecutadas.

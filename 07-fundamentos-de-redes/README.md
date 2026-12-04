@@ -60,6 +60,8 @@ El [archivo de la materia](archivo/README.md) contiene el catálogo de procedenc
 
 ## Resultados con evidencia
 
+Para interpretar un resultado, sigue una fila de la [matriz de Cadena Hotelera](proyecto-cadena-hotelera/validacion.md#cómo-leer-una-prueba-sin-confundir-diseño-y-resultado). No extrapoles una prueba a toda la red.
+
 - **Práctica de rutas estáticas:** seis pares de PC con **4 respuestas de 4** en su última prueba registrada en Packet Tracer; hubo pérdidas iniciales y se anotan por separado.
 - **Proyecto de Cadena Hotelera:** **5 de 5 escenarios conformes según el informe técnico**: conectividad local, rutas estáticas, RIPv2 y HTTP, IPv6 en una LAN y recuperación de un enlace. No es una instalación real ni una nueva ejecución de las pruebas.
 
