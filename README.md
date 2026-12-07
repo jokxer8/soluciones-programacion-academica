@@ -10,7 +10,7 @@ Recorre las materias en orden y encuentra el código, las explicaciones y las ev
 ![Pendientes: 4](https://img.shields.io/badge/Pendientes-4-94520B?style=for-the-badge)
 ![Pruebas: Windows y Linux](https://img.shields.io/badge/Pruebas-Windows%20y%20Linux-3A4B63?style=for-the-badge)
 
-[🎓 Ruta académica](#áreas-principales) · [🧪 Proyectos](#proyectos-destacados) · [📖 Guía](GUIA-DE-LECTURA.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [📍 Pendientes](PENDIENTES.md)
+[🎓 Materias](#áreas-principales) · [🌿 Mapa de conexiones](#mapa-de-conexiones-entre-materias) · [🧪 Proyectos](#proyectos-destacados) · [📖 Guía](GUIA-DE-LECTURA.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [📍 Pendientes](PENDIENTES.md)
 
 </div>
 
@@ -27,6 +27,12 @@ El portafolio reúne materias cursadas con actividades y fuentes académicas doc
 Elige una materia y abre una actividad. En **En palabras simples** encontrarás cuatro respuestas por tema o ejercicio: **¿Por qué?**, **¿Para qué?**, **¿Cómo?** y **¿Cuándo usarlo?** Después puedes seguir al código, al desarrollo o a la evidencia. Si una carpeta reúne varios ejercicios, léelos uno por uno.
 
 ¿Es tu primera vez en GitHub? La ruta [GitHub desde cero](https://github.com/jokxer8/guias-en-palabras-simples/tree/main/github) de **En palabras simples** te enseña a crear tu propio repositorio, escribir su README y dar seguimiento a una tarea. Para practicar, usa tu propio repositorio.
+
+## Mapa de conexiones entre materias
+
+[![Mapa de doce materias: Algoritmia y Programación abren tres rutas, algoritmos y abstracción, software y datos, y sistemas y redes.](assets/diagramas/mapa-conexiones-materias.svg)](MAPA-DE-MATERIAS.md)
+
+El mapa propone tres recorridos según lo que quieras aprender. Las flechas conectan temas, no indican prerrequisitos oficiales. [Ver la versión en texto con enlaces a las 12 materias](MAPA-DE-MATERIAS.md).
 
 ## Mapa de cobertura académica
 

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 456" width="650" height="456" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Cómo se conectan las materias publicadas</title>
+<desc id="descripcion">Algoritmia y programación introducen tres rutas sugeridas: estructuras, análisis y programación funcional; objetos se conecta con bases de datos e inteligencia de negocios y con ingeniería de software; sistemas computacionales, sistemas operativos y redes. No son prerrequisitos oficiales.</desc>
+<defs><marker id="flecha" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0l8 4-8 4z" fill="#426472"/></marker></defs>
+<style>text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;text-anchor:middle}.name{font-size:13px;font-weight:700;fill:#132638}.detail{font-size:11.5px;fill:#334c58}.lane{font-size:13px;font-weight:700;fill:#fff}.heading{font-size:25px;font-weight:750;fill:#152a3b}.small{font-size:12px;fill:#334c58}.arr{fill:none;stroke:#426472;stroke-width:2;marker-end:url(#flecha)}</style>
+<rect x="1" y="1" width="648" height="454" rx="17" fill="#f8f6ed" stroke="#a8babd"/>
+<text x="325" y="32" class="heading">Cómo se conectan las materias</text>
+<text x="325" y="52" class="small">Portafolio académico · 12 materias publicadas</text>
+<path class="arr" d="M309 89H342 M110 221V236 M110 287V302 M325 221V236 M325 287V302 M540 221V236 M540 287V302"/>
+<path d="M432 113v13H110v8m215-8v8m107-8h108v8" fill="none" stroke="#426472" stroke-width="2"/>
+<path class="arr" d="M236 199h-12v195h10"/>
+<g fill="#1d3b52"><rect x="21" y="134" width="178" height="28" rx="8"/><rect x="451" y="134" width="178" height="28" rx="8"/></g><rect x="236" y="134" width="178" height="28" rx="8" fill="#1c584a"/>
+<text x="110" y="153" class="lane">Algoritmos y abstracción</text><text x="325" y="153" class="lane">Software y datos</text><text x="540" y="153" class="lane">Sistemas y redes</text>
+<rect x="130" y="65" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="219" y="85" class="name">00 · Algoritmia</text><text x="219" y="103" class="detail">Diseñar una solución</text>
+<rect x="343" y="65" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="432" y="85" class="name">01 · Programación</text><text x="432" y="103" class="detail">Pasar la idea a código</text>
+<rect x="21" y="172" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="110" y="192" class="name">04 · Estructuras</text><text x="110" y="210" class="detail">Elegir cómo guardar datos</text>
+<rect x="21" y="238" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="110" y="258" class="name">05 · Análisis</text><text x="110" y="276" class="detail">Comparar soluciones</text>
+<rect x="21" y="304" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="110" y="324" class="name">15 · Funcional (SML)</text><text x="110" y="342" class="detail">Recursividad y tipos</text>
+<rect x="236" y="172" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="325" y="192" class="name">03 · Objetos</text><text x="325" y="210" class="detail">Modelar con clases</text>
+<rect x="236" y="238" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="325" y="258" class="name">06 · Bases de Datos</text><text x="325" y="276" class="detail">Modelar y consultar</text>
+<rect x="236" y="304" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="325" y="324" class="name">09 · Inteligencia de Negocios</text><text x="325" y="342" class="detail">Convertir datos en indicadores</text>
+<rect x="236" y="370" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="325" y="390" class="name">10 · Ingeniería de Software</text><text x="325" y="408" class="detail">Ordenar el ciclo del proyecto</text>
+<rect x="451" y="172" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="540" y="192" class="name">02 · Sistemas Computacionales</text><text x="540" y="210" class="detail">Memoria y representación</text>
+<rect x="451" y="238" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="540" y="258" class="name">08 · Sistemas Operativos</text><text x="540" y="276" class="detail">Procesos y servicios</text>
+<rect x="451" y="304" width="178" height="48" rx="9" fill="#fffdf8" stroke="#b9c6ca"/><text x="540" y="324" class="name">07 · Redes</text><text x="540" y="342" class="detail">Conectar equipos</text>
+<text x="325" y="440" class="small">Las flechas sugieren un recorrido; no representan prerrequisitos oficiales.</text>
+</svg>

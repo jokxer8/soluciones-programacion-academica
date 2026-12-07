@@ -1,6 +1,6 @@
 # Plan Maestro · Portafolio académico
 
-[Mapa de cobertura académica](README.md#mapa-de-cobertura-académica) · [Catálogo de materiales de origen](archivos-originales/README.md) · [Cómo interpretar los resultados](GUIA-DE-LECTURA.md#ejemplos-pruebas-y-estados)
+[Mapa de conexiones entre materias](MAPA-DE-MATERIAS.md) · [Mapa de cobertura académica](README.md#mapa-de-cobertura-académica) · [Catálogo de materiales de origen](archivos-originales/README.md) · [Cómo interpretar los resultados](GUIA-DE-LECTURA.md#ejemplos-pruebas-y-estados)
 
 [Inicio](README.md) · [Guía de lectura](GUIA-DE-LECTURA.md) · [Guía de estilo](GUIA-DE-ESTILO.md) · [Pendientes](PENDIENTES.md)
 
