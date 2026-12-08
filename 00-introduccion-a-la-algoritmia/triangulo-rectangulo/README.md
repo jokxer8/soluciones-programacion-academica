@@ -107,4 +107,4 @@ Compilo el archivo independiente con un compilador C++17 y comparo sus resultado
 
 También ejecuté el diagrama original y la corrección en RAPTOR. El original devuelve 6 como hipotenusa para 3 y 4; la versión corregida devuelve 5, área 6 y perímetro 12. La batería numérica RAPTOR completó **siete casos con el resultado esperado**, con entradas y límites distintos de los siete casos C++. El [informe](PRUEBAS-RAPTOR.md) incluye las capturas, la comparación con Newton y C++, y los pasos para repetirla.
 
-[Materia](../README.md) · [Notación](../../GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)
+[Materia](../README.md) · [Notación](../../docs/GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)

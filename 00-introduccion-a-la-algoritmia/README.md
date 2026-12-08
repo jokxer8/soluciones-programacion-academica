@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 00** · [Materia 01: Fundamentos de Programación →](../01-fundamentos-programacion) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · **Materia 00** · [Materia 01: Fundamentos de Programación →](../01-fundamentos-programacion) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%2B%2B-blue)
@@ -89,7 +89,7 @@ El triángulo también cuenta con [ejecución real en RAPTOR](triangulo-rectangu
 
 La sección reúne siete actividades, siete programas C++ independientes y documentos de lectura, diagramación y evaluación. Las diferencias entre entregas y versiones compilables están descritas en [VALIDACION.md](VALIDACION.md). El primer parcial conserva su enunciado original y ahora incluye dos soluciones nuevas, no atribuibles a la entrega histórica. El informe de resultados generales de la clase, los libros y los videos docentes no se publican como evidencia de trabajo propio.
 
-[Validación](VALIDACION.md) · [Inventario](../archivos-originales/introduccion-programacion/INVENTARIO.md) · [Guía de lectura](../GUIA-DE-LECTURA.md)
+[Validación](VALIDACION.md) · [Inventario](../archivos-originales/introduccion-programacion/INVENTARIO.md) · [Guía de lectura](../docs/GUIA-DE-LECTURA.md)
 
 ---
 
@@ -109,6 +109,6 @@ Un diagrama y un programa pueden partir del mismo problema y aun así diferir en
 
 La organización sigue la de [Bases de Datos](../06-bases-de-datos/README.md): planteamiento, desarrollo, solución disponible, documentos y validación. El tipo de evidencia cambia con la actividad: una lectura o un enunciado no se presenta como un programa ejecutado.
 
-[Pendientes del repositorio](../PENDIENTES.md) · [Volver al inicio](../README.md)
+[Pendientes del repositorio](../docs/PENDIENTES.md) · [Volver al inicio](../README.md)
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md)

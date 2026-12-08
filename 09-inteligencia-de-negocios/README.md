@@ -27,7 +27,7 @@ flowchart LR
     D --> E["Decisión y límites"]
 ```
 
-Si nunca abriste un modelo, usa la [ruta de lectura de indicadores](../GUIA-DE-LECTURA.md#inteligencia-de-negocios-de-la-pregunta-al-indicador) antes de elegir una actividad. No necesitas Power BI para seguir las fichas y los PDF.
+Si nunca abriste un modelo, usa la [ruta de lectura de indicadores](../docs/GUIA-DE-LECTURA.md#inteligencia-de-negocios-de-la-pregunta-al-indicador) antes de elegir una actividad. No necesitas Power BI para seguir las fichas y los PDF.
 
 ## Ruta de actividades
 

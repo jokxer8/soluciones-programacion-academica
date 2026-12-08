@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 00: Introducción a la Algoritmia](../00-introduccion-a-la-algoritmia) · **Materia 01** · [Materia 02: Fundamentos de Sistemas Computacionales →](../02-fundamentos-sistemas-computacionales) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 00: Introducción a la Algoritmia](../00-introduccion-a-la-algoritmia) · **Materia 01** · [Materia 02: Fundamentos de Sistemas Computacionales →](../02-fundamentos-sistemas-computacionales) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%23-blue)
@@ -144,4 +144,4 @@ C#
 
 En la tabla de actividades se puede abrir cada trabajo y consultar su objetivo, explicación, solución y documentos de apoyo. Los ejemplos se leen junto con sus unidades y condiciones; los resultados ejecutados se identifican con su informe de pruebas.
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md)

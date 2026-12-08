@@ -65,4 +65,4 @@ Se comprueban los datos indicados, no todo el dominio de enteros. No se certific
 
 Las pruebas Windows previas corresponden a su revisión inicial; las nuevas correcciones FASM se comprobaron con ejecución real en Linux. Los programas C y las rutinas NASM Windows no cambiaron.
 
-[Materia](README.md) · [Actividad C/FASM](c-y-ensamblador/README.md) · [Pendientes](../PENDIENTES.md)
+[Materia](README.md) · [Actividad C/FASM](c-y-ensamblador/README.md) · [Pendientes](../docs/PENDIENTES.md)

@@ -185,4 +185,4 @@ Actividad organizada, corregida y documentada como parte del portafolio académi
 
 ---
 
-[Volver a la materia](../README.md) · [Notación y estados](../../GUIA-DE-LECTURA.md)
+[Volver a la materia](../README.md) · [Notación y estados](../../docs/GUIA-DE-LECTURA.md)

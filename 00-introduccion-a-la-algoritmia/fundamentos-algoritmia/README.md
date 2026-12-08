@@ -77,4 +77,4 @@ Leo primero el planteamiento, sigo el desarrollo y consulto los documentos enlaz
 
 Documentación y análisis disponibles. Esta actividad no forma parte de los 32 casos ejecutados de C++: su alcance es documental.
 
-[Materia](../README.md) · [Notación](../../GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)
+[Materia](../README.md) · [Notación](../../docs/GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)

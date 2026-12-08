@@ -98,4 +98,4 @@ Compilo el archivo independiente con un compilador C++17 y comparo sus resultado
 
 5 casos ejecutados para 3.9. Las trazas 3.10–3.12 son análisis manuales. La versión compilable está verificada en Windows local y en [GitHub Actions](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/38982024711). Los datos y salidas de los casos se pueden consultar en el [registro de resultados](../tests/results-windows.json).
 
-[Materia](../README.md) · [Notación](../../GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)
+[Materia](../README.md) · [Notación](../../docs/GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)

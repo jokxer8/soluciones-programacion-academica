@@ -79,4 +79,4 @@ Leo primero el planteamiento, sigo el desarrollo y consulto los documentos enlaz
 
 Documentación, análisis y dos soluciones C++ nuevas disponibles. No forman parte de los 32 casos históricos y su verificación automatizada se documenta como pendiente.
 
-[Materia](../README.md) · [Notación](../../GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)
+[Materia](../README.md) · [Notación](../../docs/GUIA-DE-LECTURA.md) · [Inventario](../../archivos-originales/introduccion-programacion/INVENTARIO.md)

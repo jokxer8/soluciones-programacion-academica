@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [Materia 03: Programación Orientada a Objetos](../03-programacion-orientada-a-objetos) · **Materia 04** · [Materia 05: Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · [Materia 03: Programación Orientada a Objetos](../03-programacion-orientada-a-objetos) · **Materia 04** · [Materia 05: Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Materia](https://img.shields.io/badge/Materia-ICC--211--T-blue)
 ![Estado](https://img.shields.io/badge/Estado-Completado%20con%20alcance%20documentado-brightgreen)
@@ -92,4 +92,4 @@ No se dispone de una revisión página por página de todas las respuestas ni de
 
 El [mapa de entregas](MATERIALES.md) relaciona cada ficha con el tema y el documento disponible. El [inventario de fuentes](../archivos-originales/algoritmo-clasico-y-estructura-de-datos/INVENTARIO.md) documenta los materiales consultados y sus límites de publicación.
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md) · [Volver al repositorio](../README.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md) · [Volver al repositorio](../README.md)

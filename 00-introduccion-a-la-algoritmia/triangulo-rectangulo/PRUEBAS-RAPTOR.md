@@ -64,6 +64,6 @@ La [página oficial de RAPTOR](https://raptor.martincarlisle.com/) indica que la
 
 Los casos de RAPTOR cubren entradas numéricas. No se ha validado aquí su comportamiento interactivo ante texto, cancelación ni todas las expresiones que permite su cuadro de entrada. La prueba C++ de texto inválido no se atribuye al diagrama. Estos resultados tampoco prueban todas las combinaciones posibles de números en coma flotante.
 
-[Volver a la actividad](README.md) · [Pendientes](../../PENDIENTES.md)
+[Volver a la actividad](README.md) · [Pendientes](../../docs/PENDIENTES.md)
 
 **Formato de las capturas:** los tres archivos de evidencia son JPEG. La extensión se alineó con el formato real sin recodificar las imágenes ni modificar el contenido de las pruebas.

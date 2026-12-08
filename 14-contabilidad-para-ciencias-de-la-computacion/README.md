@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 14** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · **Materia 14** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Estado](https://img.shields.io/badge/Estado-Pendiente-yellow)
 

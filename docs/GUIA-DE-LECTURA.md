@@ -1,12 +1,12 @@
 # Cómo leer los ejemplos y resultados
 
-[Inicio](README.md) · [Presentación](GUIA-DE-ESTILO.md) · [Pendientes](PENDIENTES.md)
+[Inicio](../README.md) · [Presentación](GUIA-DE-ESTILO.md) · [Pendientes](PENDIENTES.md)
 
 Reúno aquí la notación que aparece en distintas materias. Cada actividad explica sus datos y condiciones particulares.
 
 ## En palabras simples
 
-![En palabras simples · Guía para estudiantes](assets/readme-banners/en-palabras-simples.svg)
+![En palabras simples · Guía para estudiantes](../assets/readme-banners/en-palabras-simples.svg)
 
 Usa esta guía si no sabes por dónde entrar. El README es la puerta de cada actividad; **En palabras simples** te da la idea y los otros enlaces te llevan al código, a la solución o al material original.
 
@@ -49,14 +49,14 @@ En los ejemplos, un porcentaje de 10 % se calcula multiplicando por 0.10. Los im
 - **¿Cómo?** Abre primero la ficha; luego identifica en el simulador los equipos y las conexiones que la ficha describe. Si buscas un resultado ya observado, revisa su evidencia.
 - **¿Cuándo usarlo?** Cuando una actividad de Redes tenga instrucciones o un archivo de Packet Tracer.
 
-En [07 · Fundamentos de Redes](07-fundamentos-de-redes/README.md), empieza por la ficha en palabras simples y abre después la entrega o el [simulador](07-fundamentos-de-redes/simuladores/README.md). Los registros de clase muestran qué se probó; que un archivo esté disponible para descargar no significa que se haya vuelto a ejecutar para publicarlo.
+En [07 · Fundamentos de Redes](../07-fundamentos-de-redes/README.md), empieza por la ficha en palabras simples y abre después la entrega o el [simulador](../07-fundamentos-de-redes/simuladores/README.md). Los registros de clase muestran qué se probó; que un archivo esté disponible para descargar no significa que se haya vuelto a ejecutar para publicarlo.
 
 ## Inteligencia de Negocios: de la pregunta al indicador
 
-1. Elige una pregunta de [Streaming](09-inteligencia-de-negocios/02-streaming/README.md) o [RegaloMundo](09-inteligencia-de-negocios/06-regalomundo/README.md).
+1. Elige una pregunta de [Streaming](../09-inteligencia-de-negocios/02-streaming/README.md) o [RegaloMundo](../09-inteligencia-de-negocios/06-regalomundo/README.md).
 2. Identifica el origen y el nivel de detalle de cada fila. Una transacción no equivale necesariamente a un cliente único.
 3. Lee primero la definición del indicador; luego identifica qué filtros lo cambian. Un PDF muestra un corte, no permite interactuar con los datos.
-4. Si vas a abrir un editable, mira qué incluye el [inventario](09-inteligencia-de-negocios/INVENTARIO.md). No rellenes fuentes no verificadas con supuestos.
+4. Si vas a abrir un editable, mira qué incluye el [inventario](../09-inteligencia-de-negocios/INVENTARIO.md). No rellenes fuentes no verificadas con supuestos.
 
 **Comprobación de lectura:** anota qué cuenta el indicador, de dónde salen sus datos y una conclusión que el material no permite sacar.
 
@@ -73,9 +73,9 @@ Un ejemplo permite seguir una solución con datos concretos. Una prueba ejecutad
 
 | Si encuentras… | ¿Por qué? | ¿Para qué? | ¿Cómo? | ¿Cuándo usarlo? |
 |---|---|---|---|---|
-| Un ejemplo ilustrado | Ayuda a seguir una idea con pocos datos. | Predecir qué debería pasar. | Calcula antes de mirar la salida; por ejemplo, prueba los catetos 3 y 4 en el [triángulo](00-introduccion-a-la-algoritmia/triangulo-rectangulo/README.md). | Antes de ejecutar el código o comparar versiones. |
-| Una prueba ejecutada | El entorno y los casos condicionan su alcance. | Confirmar qué se comprobó. | Contrasta entradas, salidas y entorno en el [informe de C/FASM](02-fundamentos-sistemas-computacionales/PRUEBAS-LINUX.md) o en las [pruebas del hotel](06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md). | Al comprobar una afirmación como «132 comparaciones correctas» o «79 pruebas correctas». |
-| Un resultado en simulación | Un simulador permite observar un modelo y no una red real. | Reconocer qué escenario se documentó. | Abre la [matriz de Cadena Hotelera](07-fundamentos-de-redes/proyecto-cadena-hotelera/validacion.md) y compara cada escenario con su evidencia. | Cuando un informe o archivo `.pkt` describe un laboratorio de redes. |
-| Una entrega o consigna | Su presencia no confirma una solución ni una calificación. | Distinguir trabajo original, material didáctico y evidencia no localizada. | Revisa la [Práctica 3](04-algoritmo-clasico-y-estructura-de-datos/practica-03/README.md): identifica el mandato y el desarrollo complementario por separado. | Antes de atribuir una entrega o interpretar el estado de una materia. |
+| Un ejemplo ilustrado | Ayuda a seguir una idea con pocos datos. | Predecir qué debería pasar. | Calcula antes de mirar la salida; por ejemplo, prueba los catetos 3 y 4 en el [triángulo](../00-introduccion-a-la-algoritmia/triangulo-rectangulo/README.md). | Antes de ejecutar el código o comparar versiones. |
+| Una prueba ejecutada | El entorno y los casos condicionan su alcance. | Confirmar qué se comprobó. | Contrasta entradas, salidas y entorno en el [informe de C/FASM](../02-fundamentos-sistemas-computacionales/PRUEBAS-LINUX.md) o en las [pruebas del hotel](../06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md). | Al comprobar una afirmación como «132 comparaciones correctas» o «79 pruebas correctas». |
+| Un resultado en simulación | Un simulador permite observar un modelo y no una red real. | Reconocer qué escenario se documentó. | Abre la [matriz de Cadena Hotelera](../07-fundamentos-de-redes/proyecto-cadena-hotelera/validacion.md) y compara cada escenario con su evidencia. | Cuando un informe o archivo `.pkt` describe un laboratorio de redes. |
+| Una entrega o consigna | Su presencia no confirma una solución ni una calificación. | Distinguir trabajo original, material didáctico y evidencia no localizada. | Revisa la [Práctica 3](../04-algoritmo-clasico-y-estructura-de-datos/practica-03/README.md): identifica el mandato y el desarrollo complementario por separado. | Antes de atribuir una entrega o interpretar el estado de una materia. |
 
 El estado de organización de una materia indica si sus actividades están documentadas. Las mejoras de software se siguen por separado en [Pendientes](PENDIENTES.md) y, para el hotel, en su [tablero](https://github.com/users/jokxer8/projects/1). Una evidencia de un parcial corresponde a esa evaluación y no sustituye una certificación de nota final.

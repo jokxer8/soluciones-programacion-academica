@@ -8,7 +8,7 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 10** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · **Materia 10** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
 
 ## En palabras simples
 

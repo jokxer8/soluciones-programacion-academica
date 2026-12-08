@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 01: Fundamentos de Programación](../01-fundamentos-programacion) · **Materia 02** · [Materia 03: Programación Orientada a Objetos →](../03-programacion-orientada-a-objetos) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 01: Fundamentos de Programación](../01-fundamentos-programacion) · **Materia 02** · [Materia 03: Programación Orientada a Objetos →](../03-programacion-orientada-a-objetos) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%20%2F%20Ensamblador-blue)
@@ -156,4 +156,4 @@ C17, ensamblador x86-64, MSVC, GCC, FASM, NASM, archivos CSV y GitHub Actions. F
 
 En la tabla de actividades se puede abrir cada trabajo y consultar su objetivo, explicación, solución y documentos de apoyo. Los ejemplos se leen junto con sus unidades y condiciones; los resultados ejecutados se identifican con su informe de pruebas.
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md)

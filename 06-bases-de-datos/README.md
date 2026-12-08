@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 05: Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos) · **Materia 06** · [Materia 07: Fundamentos de Redes →](../07-fundamentos-de-redes) · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 05: Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos) · **Materia 06** · [Materia 07: Fundamentos de Redes →](../07-fundamentos-de-redes) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-SQL-blue)
@@ -140,4 +140,4 @@ El proyecto del hotel dispone de un [tablero de mejoras y pruebas](https://githu
 
 En la tabla de actividades se puede abrir cada trabajo y consultar su objetivo, explicación, solución y documentos de apoyo. Los ejemplos se leen junto con sus unidades y condiciones; los resultados ejecutados se identifican con su informe de pruebas.
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md)

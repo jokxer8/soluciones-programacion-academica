@@ -10,7 +10,7 @@ Recorre las materias en orden y encuentra el código, las explicaciones y las ev
 ![Pendientes: 4](https://img.shields.io/badge/Pendientes-4-94520B?style=for-the-badge)
 ![Pruebas: Windows y Linux](https://img.shields.io/badge/Pruebas-Windows%20y%20Linux-3A4B63?style=for-the-badge)
 
-[🎓 Materias](#áreas-principales) · [🌿 Mapa de conexiones](#mapa-de-conexiones-entre-materias) · [🧪 Proyectos](#proyectos-destacados) · [📖 Guía](GUIA-DE-LECTURA.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [📍 Pendientes](PENDIENTES.md)
+[🎓 Materias](#áreas-principales) · [🌿 Mapa de conexiones](#mapa-de-conexiones-entre-materias) · [🧪 Proyectos](#proyectos-destacados) · [📖 Guía](docs/GUIA-DE-LECTURA.md) · [🗺️ Plan Maestro](PLAN-MAESTRO.md) · [📍 Pendientes](docs/PENDIENTES.md)
 
 </div>
 
@@ -30,9 +30,9 @@ Elige una materia y abre una actividad. En **En palabras simples** encontrarás 
 
 ## Mapa de conexiones entre materias
 
-[![Mapa de doce materias: Algoritmia y Programación abren tres rutas, algoritmos y abstracción, software y datos, y sistemas y redes.](assets/diagramas/mapa-conexiones-materias.svg)](MAPA-DE-MATERIAS.md)
+[![Mapa de doce materias: Algoritmia y Programación abren tres rutas, algoritmos y abstracción, software y datos, y sistemas y redes.](assets/diagramas/mapa-conexiones-materias.svg)](docs/MAPA-DE-MATERIAS.md)
 
-El mapa propone tres recorridos según lo que quieras aprender. Las flechas conectan temas, no indican prerrequisitos oficiales. [Ver la versión en texto con enlaces a las 12 materias](MAPA-DE-MATERIAS.md).
+El mapa propone tres recorridos según lo que quieras aprender. Las flechas conectan temas, no indican prerrequisitos oficiales. [Ver la versión en texto con enlaces a las 12 materias](docs/MAPA-DE-MATERIAS.md).
 
 ## Mapa de cobertura académica
 
@@ -46,7 +46,7 @@ El mapa distingue cobertura documental de ejecución de pruebas. Una materia pue
 
 | Ruta | Empieza por |
 |---|---|
-| 🎓 **Aprender en secuencia** | [Índice 00–15](#áreas-principales) y [guía de lectura](GUIA-DE-LECTURA.md). |
+| 🎓 **Aprender en secuencia** | [Índice 00–15](#áreas-principales) y [guía de lectura](docs/GUIA-DE-LECTURA.md). |
 | 🧪 **Revisar pruebas y código** | [C++ en Windows](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/43634987168) y [C/FASM en Linux](https://github.com/jokxer8/soluciones-programacion-academica/actions/runs/43634987047). |
 | 🌐 **Practicar redes** | [07 · Fundamentos de Redes](07-fundamentos-de-redes/README.md): fichas, entregas y simulaciones en Packet Tracer. |
 | 📊 **Preparar datos y construir indicadores** | [09 · Inteligencia de Negocios](09-inteligencia-de-negocios/README.md): informes, modelos, mapas y tableros. |
@@ -56,7 +56,7 @@ El mapa distingue cobertura documental de ejecución de pruebas. Una materia pue
 
 ## Explorar el portafolio
 
-[Materias y estados](#áreas-principales) · [Proyectos destacados](#proyectos-destacados) · [Evidencias originales](archivos-originales) · [Pendientes](PENDIENTES.md) · [Perfil del autor](https://github.com/jokxer8) · [Guía de presentación](GUIA-DE-ESTILO.md)
+[Materias y estados](#áreas-principales) · [Proyectos destacados](#proyectos-destacados) · [Evidencias originales](archivos-originales) · [Pendientes](docs/PENDIENTES.md) · [Perfil del autor](https://github.com/jokxer8) · [Guía de presentación](docs/GUIA-DE-ESTILO.md)
 
 **Ruta de aprendizaje**
 
@@ -341,7 +341,7 @@ nombre-del-ejercicio/
 
 ## Estado actual
 
-Los trabajos aún abiertos y las limitaciones de verificación se resumen en [Pendientes del repositorio](PENDIENTES.md).
+Los trabajos aún abiertos y las limitaciones de verificación se resumen en [Pendientes del repositorio](docs/PENDIENTES.md).
 
 El repositorio se encuentra en expansión.
 

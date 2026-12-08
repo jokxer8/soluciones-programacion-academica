@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 14: Contabilidad para Ciencias de la Computación](../14-contabilidad-para-ciencias-de-la-computacion) · **Materia 15** · Fin del plan numerado · [Pendientes](../PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 14: Contabilidad para Ciencias de la Computación](../14-contabilidad-para-ciencias-de-la-computacion) · **Materia 15** · Fin del plan numerado · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-SML-purple)
@@ -179,4 +179,4 @@ Esta sección queda completada con seis actividades representativas de la asigna
 
 En la tabla de actividades se puede abrir cada trabajo y consultar su objetivo, explicación, solución y documentos de apoyo. Los ejemplos se leen junto con sus unidades y condiciones; los resultados ejecutados se identifican con su informe de pruebas.
 
-[Cómo leer la notación y los estados](../GUIA-DE-LECTURA.md) · [Criterios de presentación](../GUIA-DE-ESTILO.md)
+[Cómo leer la notación y los estados](../docs/GUIA-DE-LECTURA.md) · [Criterios de presentación](../docs/GUIA-DE-ESTILO.md)
