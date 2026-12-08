@@ -4,7 +4,9 @@
 
 </div>
 
-[Portafolio académico](../README.md) · [Plan maestro](PLAN-MAESTRO.md) · [Inventario y criterio editorial](INVENTARIO.md)
+[Inicio](../README.md) · [← Materia 08: Sistemas Operativos](../08-sistemas-operativos) · **Materia 09** · [Materia 10: Introducción a la Ingeniería de Software →](../10-introduccion-a-la-ingenieria-de-software) · [Pendientes](../docs/PENDIENTES.md)
+
+[Plan maestro](PLAN-MAESTRO.md) · [Inventario y criterio editorial](INVENTARIO.md)
 
 ![Estado: Completado](https://img.shields.io/badge/Estado-Completado-165642) ![Cobertura](https://img.shields.io/badge/Fichas-9-165642) ![Herramientas](https://img.shields.io/badge/Excel%20%7C%20Power%20BI%20%7C%20XMind-1E3A5F)
 

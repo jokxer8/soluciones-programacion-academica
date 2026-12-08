@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 02: Fundamentos de Sistemas Computacionales](../02-fundamentos-sistemas-computacionales) · **Materia 03** · [Materia 04: Algoritmo Clásico y Estructura de Datos →](../04-algoritmo-clasico-y-estructura-de-datos) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 02: Fundamentos de Sistemas Computacionales](../02-fundamentos-sistemas-computacionales) · **Materia 03** · [Materia 04: Algoritmos Clásicos y Estructuras de Datos →](../04-algoritmo-clasico-y-estructura-de-datos) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%23-blue)

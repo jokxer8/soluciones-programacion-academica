@@ -2,14 +2,16 @@
 
 <h1 align="center"><img src="../assets/readme-banners/07-fundamentos-de-redes.svg" alt="Fundamentos de Redes (Networking Fundamentals)" width="100%"></h1>
 
-![Asignatura](https://img.shields.io/badge/ITT--112--T-Fundamentos%20de%20Redes-1E3A5F?style=for-the-badge)
-![Estado: Completado](https://img.shields.io/badge/Estado-Completado-15803D?style=for-the-badge)
-![Actividades](https://img.shields.io/badge/Actividades-15%20fichas-0F766E?style=for-the-badge)
-![Proyecto](https://img.shields.io/badge/Proyecto-Validado%20en%20simulaci%C3%B3n-15803D?style=for-the-badge)
-
 </div>
 
-[Inicio](../README.md) · **07 · Fundamentos de Redes · Completado** · [Actividades](actividades/README.md) · [Proyecto final](proyecto-cadena-hotelera/README.md) · [Documentos y evidencias](recursos/README.md) · [Fuentes](referencias/README.md)
+[Inicio](../README.md) · [← Materia 06: Bases de Datos](../06-bases-de-datos) · **Materia 07** · [Materia 08: Sistemas Operativos →](../08-sistemas-operativos) · [Pendientes](../docs/PENDIENTES.md)
+
+![Asignatura](https://img.shields.io/badge/ITT--112--T-Fundamentos%20de%20Redes-1E3A5F)
+![Estado: Completado](https://img.shields.io/badge/Estado-Completado-15803D)
+![Actividades](https://img.shields.io/badge/Actividades-15%20fichas-0F766E)
+![Proyecto](https://img.shields.io/badge/Proyecto-Validado%20en%20simulaci%C3%B3n-15803D)
+
+Fundamentos de Redes · Completado** · [Actividades](actividades/README.md) · [Proyecto final](proyecto-cadena-hotelera/README.md) · [Documentos y evidencias](recursos/README.md) · [Fuentes](referencias/README.md)
 
 ## En palabras simples
 

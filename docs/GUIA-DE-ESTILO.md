@@ -1,6 +1,12 @@
 # Guía de presentación del portafolio
 
-Las materias con contenido publicado comparten navegación e insignias. Las actividades conservan el contenido académico y sus explicaciones particulares; la uniformidad facilita encontrarlos sin reducirlos a textos idénticos.
+Las 16 materias comparten la misma navegación, incluidas las pendientes. Las insignias y los accesos a materiales reflejan lo que cada materia tiene disponible. Las actividades conservan el contenido académico y sus explicaciones particulares; la uniformidad facilita encontrarlos sin reducirlos a textos idénticos.
+
+## Portada y recorrido entre materias
+
+Debajo del banner va la ruta académica: **Inicio · anterior · materia actual · siguiente · Pendientes**. La materia 00 indica el comienzo y la 15 el final. Las materias pendientes 11 a 14 forman parte de la ruta; sus portadas indican que todavía no hay material. Los accesos locales, como actividades, proyecto e inventario, van en una línea aparte, sin sustituir la ruta.
+
+Antes de publicar, abre la portada en GitHub y comprueba los enlaces en ambos sentidos, el estado de la materia y el texto visible del banner. Guarda los SVG en UTF-8 y revisa la imagen renderizada: que el código XML abra no garantiza que las tildes y signos se lean bien.
 
 ## En palabras simples
 

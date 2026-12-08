@@ -6,11 +6,13 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 13** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 12: Programación Web](../12-programacion-web) · **Materia 13** · [Materia 14: Contabilidad para Ciencias de la Computación →](../14-contabilidad-para-ciencias-de-la-computacion) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Estado](https://img.shields.io/badge/Estado-Pendiente-yellow)
 
 Materia planificada en el orden académico. El contenido se incorporará cuando esté disponible.
+
+[Índice de materias](../README.md#áreas-principales)
 
 ## En palabras simples
 

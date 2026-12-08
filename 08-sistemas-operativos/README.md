@@ -2,13 +2,15 @@
 
 <h1 align="center"><img src="../assets/readme-banners/08-sistemas-operativos.svg" alt="Sistemas Operativos (Operating Systems)" width="100%"></h1>
 
-![Estado](https://img.shields.io/badge/Estado-Completado-15803D?style=for-the-badge)
-![Asignatura](https://img.shields.io/badge/ISC--364-Sistemas%20Operativos-1E3A8A?style=for-the-badge)
-![Enfoque](https://img.shields.io/badge/enfoque-teor%C3%ADa%20%2B%20pr%C3%A1ctica-0F766E?style=for-the-badge)
-
 </div>
 
-[Inicio](../README.md) · **Materia 08** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 07: Fundamentos de Redes](../07-fundamentos-de-redes) · **Materia 08** · [Materia 09: Inteligencia de Negocios →](../09-inteligencia-de-negocios) · [Pendientes](../docs/PENDIENTES.md)
+
+![Estado](https://img.shields.io/badge/Estado-Completado-15803D)
+![Asignatura](https://img.shields.io/badge/ISC--364-Sistemas%20Operativos-1E3A8A)
+![Enfoque](https://img.shields.io/badge/enfoque-teor%C3%ADa%20%2B%20pr%C3%A1ctica-0F766E)
+
+[Índice de materias](../README.md#áreas-principales)
 
 ## En palabras simples
 

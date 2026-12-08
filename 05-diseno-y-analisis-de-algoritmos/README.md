@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [← Materia 04: Algoritmo Clásico y Estructura de Datos](../04-algoritmo-clasico-y-estructura-de-datos) · **Materia 05** · [Materia 06: Bases de Datos →](../06-bases-de-datos) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 04: Algoritmos Clásicos y Estructuras de Datos](../04-algoritmo-clasico-y-estructura-de-datos) · **Materia 05** · [Materia 06: Bases de Datos →](../06-bases-de-datos) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%23-blue)

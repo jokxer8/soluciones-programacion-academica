@@ -6,11 +6,13 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 12** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 11: Arquitectura de Software](../11-arquitectura-de-software) · **Materia 12** · [Materia 13: Introducción a la Inteligencia Artificial →](../13-introduccion-a-la-inteligencia-artificial) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Estado](https://img.shields.io/badge/Estado-Pendiente-yellow)
 
 Materia planificada en el orden académico. El contenido se incorporará cuando esté disponible.
+
+[Índice de materias](../README.md#áreas-principales)
 
 ## En palabras simples
 

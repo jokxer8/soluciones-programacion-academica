@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · [Materia 03: Programación Orientada a Objetos](../03-programacion-orientada-a-objetos) · **Materia 04** · [Materia 05: Diseño y Análisis de Algoritmos](../05-diseno-y-analisis-de-algoritmos) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 03: Programación Orientada a Objetos](../03-programacion-orientada-a-objetos) · **Materia 04** · [Materia 05: Diseño y Análisis de Algoritmos →](../05-diseno-y-analisis-de-algoritmos) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Materia](https://img.shields.io/badge/Materia-ICC--211--T-blue)
 ![Estado](https://img.shields.io/badge/Estado-Completado%20con%20alcance%20documentado-brightgreen)

@@ -6,7 +6,7 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 00** · [Materia 01: Fundamentos de Programación →](../01-fundamentos-programacion) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · Inicio del plan numerado · **Materia 00** · [Materia 01: Fundamentos de Programación →](../01-fundamentos-programacion) · [Pendientes](../docs/PENDIENTES.md)
 
 
 ![Lenguaje](https://img.shields.io/badge/Lenguaje-C%2B%2B-blue)

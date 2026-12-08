@@ -6,11 +6,13 @@
 
 </div>
 
-[Inicio](../README.md) · **Materia 14** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 13: Introducción a la Inteligencia Artificial](../13-introduccion-a-la-inteligencia-artificial) · **Materia 14** · [Materia 15: Programación Funcional (SML) →](../15-programacion-funcional-sml) · [Pendientes](../docs/PENDIENTES.md)
 
 ![Estado](https://img.shields.io/badge/Estado-Pendiente-yellow)
 
 Materia planificada en el orden académico. El contenido se incorporará cuando esté disponible.
+
+[Índice de materias](../README.md#áreas-principales)
 
 ## En palabras simples
 

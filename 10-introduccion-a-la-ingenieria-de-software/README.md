@@ -2,13 +2,15 @@
 
 <h1 align="center"><img src="../assets/readme-banners/10-introduccion-a-la-ingenieria-de-software.svg" alt="Introducción a la Ingeniería de Software (Introduction to Software Engineering)" width="100%"></h1>
 
-![Estado](https://img.shields.io/badge/Estado-Completado-15803D?style=for-the-badge)
-![Asignatura](https://img.shields.io/badge/ICC--341--T-Ingenier%C3%ADa%20de%20Software-1E3A8A?style=for-the-badge)
-![Enfoque](https://img.shields.io/badge/enfoque-an%C3%A1lisis%20%2B%20modelado-0F766E?style=for-the-badge)
-
 </div>
 
-[Inicio](../README.md) · **Materia 10** · [Índice de materias](../README.md#áreas-principales) · [Pendientes](../docs/PENDIENTES.md)
+[Inicio](../README.md) · [← Materia 09: Inteligencia de Negocios](../09-inteligencia-de-negocios) · **Materia 10** · [Materia 11: Arquitectura de Software →](../11-arquitectura-de-software) · [Pendientes](../docs/PENDIENTES.md)
+
+![Estado](https://img.shields.io/badge/Estado-Completado-15803D)
+![Asignatura](https://img.shields.io/badge/ICC--341--T-Ingenier%C3%ADa%20de%20Software-1E3A8A)
+![Enfoque](https://img.shields.io/badge/enfoque-an%C3%A1lisis%20%2B%20modelado-0F766E)
+
+[Índice de materias](../README.md#áreas-principales)
 
 ## En palabras simples
 
