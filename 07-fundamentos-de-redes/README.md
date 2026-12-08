@@ -11,7 +11,7 @@
 ![Actividades](https://img.shields.io/badge/Actividades-15%20fichas-0F766E)
 ![Proyecto](https://img.shields.io/badge/Proyecto-Validado%20en%20simulaci%C3%B3n-15803D)
 
-Fundamentos de Redes · Completado** · [Actividades](actividades/README.md) · [Proyecto final](proyecto-cadena-hotelera/README.md) · [Documentos y evidencias](recursos/README.md) · [Fuentes](referencias/README.md)
+**Explorar la materia:** [Actividades](actividades/README.md) · [Proyecto final](proyecto-cadena-hotelera/README.md) · [Documentos y evidencias](recursos/README.md) · [Fuentes](referencias/README.md)
 
 ## En palabras simples
 

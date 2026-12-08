@@ -49,12 +49,12 @@ Se publican las presentaciones de los capítulos 1, 2 y 4, además de dos guías
 |---|---|---|
 | 1. Fundamentos | Funciones, estructura y componentes de un sistema operativo | [Tarea 1](actividades/tarea-01/README.md) |
 | 2. Virtualización | Máquinas virtuales, hipervisores y nube | [Tarea 2](actividades/tarea-02/README.md) |
-| 3. Sistemas de escritorio | Instalación de Windows, particiones y cuentas | [Tareas 3 y 4](actividades/tarea-03/README.md) · [Tarea 4](actividades/tarea-04/README.md) |
-| 4. Interacción y automatización | Shell, intérpretes de mandatos y scripts | [Tarea 4 y proyecto grupal](actividades/tarea-04/README.md) |
-| 5. Gestión y protección | Grupos, copias de seguridad, antivirus, firewall, actualizaciones y cifrado | [Tareas 5–9](actividades/tarea-05/README.md) · [Tarea 7](actividades/tarea-07/README.md) · [Tarea 8](actividades/tarea-08/README.md) · [Tarea 9](actividades/tarea-09/README.md) |
+| 3. Sistemas de escritorio | Instalación de Windows, particiones y cuentas | [Tarea 3](actividades/tarea-03/README.md) · [Tarea 4](actividades/tarea-04/README.md) |
+| 4. Interacción y automatización | Shell, intérpretes de mandatos y scripts | [Tarea 4](actividades/tarea-04/README.md) · [Tarea 6](actividades/tarea-06/README.md) · [Exposición sobre Shell en Windows](proyectos/README.md#1-shell-intérpretes-de-mandatos-y-scripts-en-windows) |
+| 5. Gestión y protección | Grupos, copias de seguridad, antivirus, firewall, actualizaciones y cifrado | [Tarea 5](actividades/tarea-05/README.md) · [Tarea 7](actividades/tarea-07/README.md) · [Tarea 8](actividades/tarea-08/README.md) · [Tarea 9](actividades/tarea-09/README.md) |
 | 6. Otros sistemas | Sistemas móviles, macOS y Linux | [Tarea 10](actividades/tarea-10/README.md) · [Tarea 11](actividades/tarea-11/README.md) |
-| 7. Recursos del sistema | Respaldo, sistemas de archivos y memoria | [Tareas 12–14](actividades/tarea-12/README.md) · [Tarea 13](actividades/tarea-13/README.md) · [Tarea 14](actividades/tarea-14/README.md) |
-| 8. Administración de servidores | Windows Server, TCP/IP, DNS, DHCP y Active Directory | [Tareas 15–17](actividades/tarea-15/README.md) · [Tarea 16](actividades/tarea-16/README.md) · [Tarea 17](actividades/tarea-17/README.md) |
+| 7. Recursos del sistema | Respaldo, sistemas de archivos y memoria | [Tarea 12](actividades/tarea-12/README.md) · [Tarea 13](actividades/tarea-13/README.md) · [Tarea 14](actividades/tarea-14/README.md) |
+| 8. Administración de servidores | Windows Server, TCP/IP, DNS, DHCP y Active Directory | [Tarea 15](actividades/tarea-15/README.md) · [Tarea 16](actividades/tarea-16/README.md) · [Tarea 17](actividades/tarea-17/README.md) |
 
 ## Competencias reflejadas en las evidencias
 
