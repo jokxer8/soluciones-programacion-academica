@@ -26,8 +26,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-03-instalacion-windows-teoria.pdf](../../evidencias/tareas/tarea-03-instalacion-windows-teoria.pdf)
-- [tarea-03-instalacion-windows-practica.pdf](../../evidencias/tareas/tarea-03-instalacion-windows-practica.pdf)
+- [tarea-03-instalacion-windows-teoria.pdf](../../evidencias/tareas/windows-cliente/tarea-03-instalacion-windows-teoria.pdf)
+- [tarea-03-instalacion-windows-practica.pdf](../../evidencias/tareas/windows-cliente/tarea-03-instalacion-windows-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

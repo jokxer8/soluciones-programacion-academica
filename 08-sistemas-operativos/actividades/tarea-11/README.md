@@ -35,8 +35,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-11-linux-teoria.pdf](../../evidencias/tareas/tarea-11-linux-teoria.pdf)
-- [tarea-11-linux-practica.pdf](../../evidencias/tareas/tarea-11-linux-practica.pdf)
+- [tarea-11-linux-teoria.pdf](../../evidencias/tareas/linux-y-memoria/tarea-11-linux-teoria.pdf)
+- [tarea-11-linux-practica.pdf](../../evidencias/tareas/linux-y-memoria/tarea-11-linux-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

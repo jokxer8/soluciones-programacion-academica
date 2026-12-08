@@ -28,8 +28,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-10-sistemas-moviles-macos-teoria.pdf](../../evidencias/tareas/tarea-10-sistemas-moviles-macos-teoria.pdf)
-- [tarea-10-instalacion-macos-practica.pdf](../../evidencias/tareas/tarea-10-instalacion-macos-practica.pdf)
+- [tarea-10-sistemas-moviles-macos-teoria.pdf](../../evidencias/tareas/macos-y-moviles/tarea-10-sistemas-moviles-macos-teoria.pdf)
+- [tarea-10-instalacion-macos-practica.pdf](../../evidencias/tareas/macos-y-moviles/tarea-10-instalacion-macos-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

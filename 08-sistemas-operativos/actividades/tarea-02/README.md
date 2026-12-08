@@ -35,7 +35,7 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-02-virtualizacion-teoria.pdf](../../evidencias/tareas/tarea-02-virtualizacion-teoria.pdf)
+- [tarea-02-virtualizacion-teoria.pdf](../../evidencias/tareas/fundamentos-y-virtualizacion/tarea-02-virtualizacion-teoria.pdf)
 
 ## Conceptos y competencias relacionados
 

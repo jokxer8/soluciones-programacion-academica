@@ -26,8 +26,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-14-memoria-virtual-teoria.pdf](../../evidencias/tareas/tarea-14-memoria-virtual-teoria.pdf)
-- [tarea-14-memoria-virtual-practica.pdf](../../evidencias/tareas/tarea-14-memoria-virtual-practica.pdf)
+- [tarea-14-memoria-virtual-teoria.pdf](../../evidencias/tareas/linux-y-memoria/tarea-14-memoria-virtual-teoria.pdf)
+- [tarea-14-memoria-virtual-practica.pdf](../../evidencias/tareas/linux-y-memoria/tarea-14-memoria-virtual-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

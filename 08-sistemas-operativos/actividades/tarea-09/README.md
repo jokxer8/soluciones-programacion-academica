@@ -35,7 +35,7 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-09-herramientas-ciberseguridad-bitlocker.pdf](../../evidencias/tareas/tarea-09-herramientas-ciberseguridad-bitlocker.pdf)
+- [tarea-09-herramientas-ciberseguridad-bitlocker.pdf](../../evidencias/tareas/respaldo-y-seguridad/tarea-09-herramientas-ciberseguridad-bitlocker.pdf)
 
 ## Conceptos y competencias relacionados
 

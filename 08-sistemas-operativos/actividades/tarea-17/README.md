@@ -26,8 +26,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-17-active-directory-teoria.pdf](../../evidencias/tareas/tarea-17-active-directory-teoria.pdf)
-- [tarea-17-active-directory-practica.pdf](../../evidencias/tareas/tarea-17-active-directory-practica.pdf)
+- [tarea-17-active-directory-teoria.pdf](../../evidencias/tareas/windows-server-y-red/tarea-17-active-directory-teoria.pdf)
+- [tarea-17-active-directory-practica.pdf](../../evidencias/tareas/windows-server-y-red/tarea-17-active-directory-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

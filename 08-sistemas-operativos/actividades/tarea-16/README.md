@@ -42,8 +42,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-16-redes-windows-server-teoria.pdf](../../evidencias/tareas/tarea-16-redes-windows-server-teoria.pdf)
-- [tarea-16-dhcp-dns-practica.pdf](../../evidencias/tareas/tarea-16-dhcp-dns-practica.pdf)
+- [tarea-16-redes-windows-server-teoria.pdf](../../evidencias/tareas/windows-server-y-red/tarea-16-redes-windows-server-teoria.pdf)
+- [tarea-16-dhcp-dns-practica.pdf](../../evidencias/tareas/windows-server-y-red/tarea-16-dhcp-dns-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

@@ -26,8 +26,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-13-sistemas-archivos-teoria.pdf](../../evidencias/tareas/tarea-13-sistemas-archivos-teoria.pdf)
-- [tarea-13-almacenamiento-linux-practica.pdf](../../evidencias/tareas/tarea-13-almacenamiento-linux-practica.pdf)
+- [tarea-13-sistemas-archivos-teoria.pdf](../../evidencias/tareas/linux-y-memoria/tarea-13-sistemas-archivos-teoria.pdf)
+- [tarea-13-almacenamiento-linux-practica.pdf](../../evidencias/tareas/linux-y-memoria/tarea-13-almacenamiento-linux-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

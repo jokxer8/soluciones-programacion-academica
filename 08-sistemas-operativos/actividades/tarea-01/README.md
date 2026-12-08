@@ -26,7 +26,7 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-01-fundamentos-teoria.pdf](../../evidencias/tareas/tarea-01-fundamentos-teoria.pdf)
+- [tarea-01-fundamentos-teoria.pdf](../../evidencias/tareas/fundamentos-y-virtualizacion/tarea-01-fundamentos-teoria.pdf)
 
 ## Conceptos y competencias relacionados
 

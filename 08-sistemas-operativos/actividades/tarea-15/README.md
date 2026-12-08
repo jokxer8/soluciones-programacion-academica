@@ -26,8 +26,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-15-windows-server-teoria.pdf](../../evidencias/tareas/tarea-15-windows-server-teoria.pdf)
-- [tarea-15-windows-server-practica.pdf](../../evidencias/tareas/tarea-15-windows-server-practica.pdf)
+- [tarea-15-windows-server-teoria.pdf](../../evidencias/tareas/windows-server-y-red/tarea-15-windows-server-teoria.pdf)
+- [tarea-15-windows-server-practica.pdf](../../evidencias/tareas/windows-server-y-red/tarea-15-windows-server-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

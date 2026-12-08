@@ -35,7 +35,7 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-04-windows-particiones-usuarios.pdf](../../evidencias/tareas/tarea-04-windows-particiones-usuarios.pdf)
+- [tarea-04-windows-particiones-usuarios.pdf](../../evidencias/tareas/windows-cliente/tarea-04-windows-particiones-usuarios.pdf)
 
 ## Conceptos y competencias relacionados
 

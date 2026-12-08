@@ -26,7 +26,7 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-12-respaldo-linux-teoria.pdf](../../evidencias/tareas/tarea-12-respaldo-linux-teoria.pdf)
+- [tarea-12-respaldo-linux-teoria.pdf](../../evidencias/tareas/linux-y-memoria/tarea-12-respaldo-linux-teoria.pdf)
 
 ## Conceptos y competencias relacionados
 

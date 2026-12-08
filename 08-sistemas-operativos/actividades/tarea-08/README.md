@@ -35,8 +35,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-08-seguridad-sistema-teoria.pdf](../../evidencias/tareas/tarea-08-seguridad-sistema-teoria.pdf)
-- [tarea-08-seguridad-mantenimiento-practica.pdf](../../evidencias/tareas/tarea-08-seguridad-mantenimiento-practica.pdf)
+- [tarea-08-seguridad-sistema-teoria.pdf](../../evidencias/tareas/respaldo-y-seguridad/tarea-08-seguridad-sistema-teoria.pdf)
+- [tarea-08-seguridad-mantenimiento-practica.pdf](../../evidencias/tareas/respaldo-y-seguridad/tarea-08-seguridad-mantenimiento-practica.pdf)
 
 ## Conceptos y competencias relacionados
 

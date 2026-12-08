@@ -35,8 +35,8 @@ Esta página organiza la documentación localizada; no asigna calificación ni d
 
 ## Evidencias PDF
 
-- [tarea-07-copias-seguridad-grupos-teoria.pdf](../../evidencias/tareas/tarea-07-copias-seguridad-grupos-teoria.pdf)
-- [tarea-07-copias-seguridad-grupos-practica.pdf](../../evidencias/tareas/tarea-07-copias-seguridad-grupos-practica.pdf)
+- [tarea-07-copias-seguridad-grupos-teoria.pdf](../../evidencias/tareas/respaldo-y-seguridad/tarea-07-copias-seguridad-grupos-teoria.pdf)
+- [tarea-07-copias-seguridad-grupos-practica.pdf](../../evidencias/tareas/respaldo-y-seguridad/tarea-07-copias-seguridad-grupos-practica.pdf)
 
 ## Conceptos y competencias relacionados
 
