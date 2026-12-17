@@ -18,6 +18,8 @@
 
 ## Evidencias
 
+**[Reproduce la comparación de ventas y utilidad](demo/README.md).** Una muestra ficticia con consulta SQL, gráfica y tres comprobaciones. No es el archivo ni la validación del tablero original de Power BI.
+
 - [Informe documentado](evidencias/informe-novaretail.pdf).
 - [Ficha técnica y medidas](MODELO.md).
 

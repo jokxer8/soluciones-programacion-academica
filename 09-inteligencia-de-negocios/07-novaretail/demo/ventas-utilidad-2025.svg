@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="370" viewBox="0 0 800 370" role="img" aria-labelledby="t d" xml:lang="es">
+<title id="t">NovaRetail: la categoría que más vende no es la que deja más utilidad</title>
+<desc id="d">Datos ficticios de 2025. Tecnología vende 1500 y gana 40; Oficina vende 600 y gana 180; Mobiliario vende 350 y gana 70. Los paneles usan escalas distintas.</desc>
+<rect width="800" height="370" rx="18" fill="#102138"/>
+<g font-family="system-ui,sans-serif">
+<text x="32" y="37" fill="#89dfb6" font-size="15" font-weight="650">NOVARETAIL · DATOS FICTICIOS · 2025</text>
+<text x="32" y="73" fill="#f6f7f2" font-size="25" font-weight="750">Quién vende más y quién deja más utilidad</text>
+<rect x="32" y="98" width="354" height="209" rx="12" fill="#1a2e48"/>
+<rect x="414" y="98" width="354" height="209" rx="12" fill="#1a2e48"/>
+<g fill="#f6f7f2" font-size="20" font-weight="700"><text x="49" y="129">Ventas</text><text x="431" y="129">Utilidad</text></g>
+<g fill="#c5d1e2" font-size="13"><text x="49" y="152">Escala: 0 a 1 500</text><text x="431" y="152">Escala: 0 a 180</text></g>
+<g fill="#f6f7f2" font-size="14">
+<text x="49" y="183">Tecnología</text><text x="49" y="223">Oficina</text><text x="49" y="263">Mobiliario</text>
+<text x="431" y="183">Tecnología</text><text x="431" y="223">Oficina</text><text x="431" y="263">Mobiliario</text>
+</g>
+<g fill="#7494b8">
+<rect x="139" y="209" width="64" height="18" rx="4"/><rect x="139" y="249" width="37.33" height="18" rx="4"/>
+<rect x="521" y="169" width="35.56" height="18" rx="4"/><rect x="521" y="249" width="62.22" height="18" rx="4"/>
+</g>
+<g fill="#89dfb6"><rect x="139" y="169" width="160" height="18" rx="4"/><rect x="521" y="209" width="160" height="18" rx="4"/></g>
+<g fill="#f6f7f2" font-size="15">
+<text x="311" y="183">1 500</text><text x="215" y="223">600</text><text x="188" y="263">350</text>
+<text x="567" y="183">40</text><text x="692" y="223">180</text><text x="595" y="263">70</text>
+</g>
+<text x="32" y="343" fill="#c5d1e2" font-size="14">Compara las barras dentro de cada panel: no comparten escala.</text>
+</g></svg>

@@ -1,0 +1,4 @@
+2025: [('Tecnologia', 150000, 4000), ('Oficina', 60000, 18000), ('Mobiliario', 35000, 7000)]
+2026: [('Tecnologia', 180000, 15000), ('Oficina', 45000, 9000)]
+2024: []
+3 comprobaciones correctas.
