@@ -43,7 +43,7 @@ Imagina que alguien llama para reservar una habitación. El personal registra al
 
 ## Qué trabajé y cómo leer los ejemplos
 
-Integro el modelo relacional con una aplicación de escritorio desarrollada en equipo. Las 79 pruebas funcionales documentadas son casos comprobados, no pantallas ni tablas. En el almacenamiento de contraseñas, 600 000 indica iteraciones de derivación; una sal de 16 bytes equivale a 128 bits y la clave derivada de 32 bytes, a 256 bits. Estos tamaños no indican la longitud de la contraseña.
+Desarrollé desde cero la aplicación de escritorio en C# y Windows Forms, diseñé la interfaz inicial e integré la base de datos SQL Server. La sección [Autoría](#autoría) distingue mi aporte de las contribuciones de Gabriel y Camila. Las 79 pruebas funcionales documentadas son casos comprobados, no pantallas ni tablas. En el almacenamiento de contraseñas, 600 000 indica iteraciones de derivación; una sal de 16 bytes equivale a 128 bits y la clave derivada de 32 bytes, a 256 bits. Estos tamaños no indican la longitud de la contraseña.
 
 ## Descripción de la actividad
 
@@ -100,7 +100,12 @@ Los modelos y documentos de apoyo se encuentran en el [inventario de documentos]
 
 ## Autoría
 
-Kelvin Del Castillo Torres, Gabriel Galasso y Camila Vasquez, según los créditos conservados del proyecto.
+Este fue un proyecto grupal. Los aportes se distribuyeron así:
+
+- **Kelvin César Del Castillo Torres:** desarrollo de la aplicación de escritorio desde cero, diseño de la interfaz inicial e integración con SQL Server.
+- **Gabriel Galasso y Camila Vasquez:** trabajo en la base de datos.
+- **Gabriel Galasso:** mejoras visuales posteriores, incluidos los temas claro y oscuro y el logotipo.
+- **Decisión del equipo:** usar una vista SQL para los informes y reportes.
 
 ---
 
