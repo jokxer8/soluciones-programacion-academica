@@ -20,6 +20,14 @@ El portafolio reúne materias cursadas con actividades y fuentes académicas doc
 
 ---
 
+## Tres formas de comprobar el trabajo
+
+| Caso | Punto de entrada | Qué puedes verificar |
+|---|---|---|
+| Reservas de Hotel · C# y SQL Server | [Reproducir las pruebas](06-bases-de-datos/hotel-reservas-proyecto-final/docs/PRUEBAS-FUNCIONALES.md#reproducción) | La batería prueba solapamientos, cancelaciones y cambios de reserva en una base desechable. El resultado documentado es de laboratorio. |
+| Comparación C/FASM · Linux | [Consultar el informe de validación](02-fundamentos-sistemas-computacionales/PRUEBAS-LINUX.md) | Doce pares de soluciones se compararon con conjuntos de entrada documentados. |
+| NovaRetail · Power BI | [Inspeccionar las medidas y el modelo](09-inteligencia-de-negocios/07-novaretail/MODELO.md) | Una práctica individual separa ventas, utilidad y unidades con datos de ejemplo. |
+
 ## En palabras simples
 
 ![En palabras simples · Guía para estudiantes](assets/readme-banners/en-palabras-simples.svg)
