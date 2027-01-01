@@ -14,6 +14,8 @@ Recorre las materias en orden y encuentra el código, las explicaciones y las ev
 
 </div>
 
+**Portafolio académico** · [Mapa de proyectos Jokxer](https://github.com/jokxer8/jokxer8/blob/main/docs/MAPA-DE-PROYECTOS.md) · [Guías para aprender](https://github.com/jokxer8/guias-en-palabras-simples) · [Laboratorio práctico](https://github.com/jokxer8/laboratorio-desarrollo-practico)
+
 Soy Kelvin César Del Castillo Torres. Este portafolio reúne soluciones, actividades y proyectos de mi formación en Ingeniería en Ciencias de la Computación en la **PUCMM**, con entregas originales, explicaciones y pruebas diferenciadas.
 
 El portafolio reúne materias cursadas con actividades y fuentes académicas documentadas, además de materias planificadas en estado pendiente. Explico cómo abordé los problemas, conservo las entregas disponibles y distingo las revisiones nuevas de los trabajos originales. El mapa de cobertura indica qué se publicó. La guía de lectura explica cómo distinguir un ejemplo, una entrega y una prueba ejecutada.
